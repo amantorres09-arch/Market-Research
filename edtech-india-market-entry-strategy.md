@@ -122,48 +122,119 @@ Only company publishing quarterly Teacher NPS scores and school outcome data.
 
 **Positioning:** 30–55% below LEAD/XSEED for comparable coverage.
 
-## 12-Month Roadmap
+## 12-Month Roadmap — November 2026 Revised (Distributor-First Model)
 
-### Phase 1 (Month 1–3): Foundation
-- Product: NEP audit, Tier 1 Essentials (4 training modules)
-- Market: Field sales Jaipur + Nagpur, WhatsApp 300 schools, 1 Sahodaya event
-- Target: 25 schools, INR 15–25L ARR, 2 cities
-- Hires: 2 field reps, 1 curriculum lead, 1 inside sales
+### Phase 1 (Month 1–3): Distributor Recruitment & Pilot (Target: 50–100 schools)
+**Strategic Shift:** Prioritize distributor/channel partner identification over direct field sales.
 
-### Phase 2 (Month 4–6): Proof
-- Product: Tier 2 Growth (bilingual content, parent app, analytics)
-- Market: Expand to 5 cities, 1 national expo, publish Teacher NPS, Google Ads
-- Target: 100 schools, 40+ on Tier 2, INR 60–90L ARR
-- Hires: 1 regional sales manager, 1 content specialist, 1 success manager
+- **Product:** NEP audit, Tier 1 Essentials (offline playable content, 2-hour teacher onboarding, 4 training modules/year)
+- **Market:**
+  - Identify & recruit 1–2 school chains (50–100 schools) in Jaipur, Pune as pilots
+  - Recruit 3–5 textbook/ERP distributors; negotiate 20–25% commission + co-marketing budget
+  - Secure 1–2 state education department champion relationships (for government pilot)
+  - Pricing locked: ₹2,500–3,500/student/year (30–50% below LEAD)
+- **Target:** 50–100 schools onboarded; 100% teacher adoption (login ≥2x/week); 25%+ learning gains measured
+- **Hires:** Regional Sales Manager (distributor-focused), Curriculum Lead, Inside Sales (WhatsApp), Customer Success Manager
+- **Budget:** ₹30–50L
 
-### Phase 3 (Month 7–9): Scale
-- Product: Tier 3 Complete (LMS, assessment, competency), 2nd language
-- Market: Referral program, 2 Sahodaya presentations/month, LinkedIn + YouTube
-- Target: 250 schools, 80+ Tier 2–3, INR 1.5–2.5Cr ARR
-- Hires: 1 partnerships head, 2 field reps, 1 product manager
+### Phase 2 (Month 4–6): Proof & Channel Ramp (Target: 500–750 schools)
+**Goal:** Validate outcomes; activate distributor network; launch government pilot.
 
-### Phase 4 (Month 10–12): Consolidate
-- Product: Tier 3 stable, Enterprise Tier 4 pilot, school health scoring
-- Market: Year 2 renewal push (80%+ target), announce 15+ cities
-- Target: 400+ schools, INR 3–4Cr ARR, 12–15 cities, 80%+ renewal
-- Hires: VP Sales, 1 enterprise account mgr, 1 marketing manager
+- **Product:** 
+  - Tier 2 Growth (offline + bilingual content, parent app, basic analytics, low-bandwidth mode)
+  - Teacher performance dashboard; WhatsApp-based engagement alerts
+- **Market:**
+  - Publish 3–5 outcome case studies from Phase 1 pilots (30%+ learning gains)
+  - Activate 5–8 distributors live; each targeting 50–100 schools
+  - Launch government school pilot: 1–2 state departments, 100–200 schools
+  - Expand to 5 regional languages (Hindi, Marathi, Telugu, Kannada, Tamil)
+- **Target:** 500+ schools; 95%+ teacher monthly active users; 28%+ avg learning gains; <10% churn; NPS ≥60 from principals
+- **Hires:** Partnerships Manager, Content Specialist (regional languages), Government Relations Manager
+- **Budget:** ₹1–1.5Cr
 
-## Top 5 Risks & Mitigations
+### Phase 3 (Month 7–9): Scale via Channels & Government (Target: 2,500–3,500 schools)
+**Strategic Focus:** Maximize distributor productivity; close initial government contracts; establish brand leadership.
 
-**Risk 1 — Trust barrier post-BYJU's (High likelihood, High impact)**
-- Mitigation: Free NEP audit (zero-risk); lighthouse schools for outcomes; Sahodaya endorsement
+- **Product:** 
+  - Tier 3 Complete (LMS, assessments, competency tracking, teacher peer-learning community)
+  - Mobile app for teachers (offline playable lessons; WhatsApp sync)
+  - Add 5+ regional languages (total 10+ languages)
+- **Market:**
+  - Secure government contracts in 2–3 states (1,000+ schools at ₹1.5K–2.5K/student via state procurement)
+  - Scale distributor network: 8–12 active distributors; monthly performance reviews; co-branded case studies
+  - Launch premium tier (school performance analytics, principal dashboards; +15% ARR upsell)
+  - Education conference presence (NASSCOM, state education forums)
+- **Target:** 3,000+ schools (60% distributor, 25% government, 15% direct); 50%+ distributor channel contribution to ARR; 32%+ avg learning gains; ₹10–12Cr ARR projection
+- **Hires:** VP Sales, 4–6 field trainers (state-based), 2 Government Relations Managers, Brand/PR Manager
+- **Budget:** ₹2–2.5Cr
 
-**Risk 2 — Teacher training quality at scale (High likelihood, High impact)**
-- Mitigation: Certified city trainer network; video modules; publish Teacher NPS quarterly
+### Phase 4 (Month 10–12): Consolidate & Fundraise (Target: 5,000+ schools; ₹10–15Cr ARR by EOY)
+**Goal:** Achieve profitability on operations; position for Series A; establish market leadership in budget segment.
 
-**Risk 3 — Competitive response from funded incumbents (Medium, High impact)**
-- Mitigation: Move fast Months 1–6; first-mover relationships have high switching cost; modular model structural moat
+- **Product:**
+  - Tier 3 stable; Enterprise Tier 4 pilot (white-label for school chains; custom curriculum for states)
+  - AI-powered personalized learning module (beta); school health scoring system
+- **Market:**
+  - Expand government contracts to 2–3 additional states (total 1,500–2,000 government schools)
+  - Optimize top 5–8 distributors; begin recruitment of secondary distributor network (5–10 more)
+  - Build state curriculum alignment partnerships (8–10 states)
+  - Prepare Series A materials; target ₹50–100Cr raise
+- **Target:** 5,000+ schools; 60%+ distributor channel mix; ₹10–15Cr ARR; 1,500+ government schools; 95%+ teacher adoption; 33%+ avg learning gains; <5% churn; NPS ≥65; operating EBITDA breakeven
+- **Hires:** VP Product, Head of Government Relations, Director of Finance/Operations
+- **Budget:** ₹3–4Cr (including fundraising, state expansion, secondary distributor support)
 
-**Risk 4 — NEP urgency weakens if state adoption slows (Medium, Medium impact)**
-- Mitigation: Build standalone quality outcomes; track state policy monthly
+**Financial Trajectory:**
+| Quarter | Schools | ARR (₹Cr) | Burn (₹L/mo) | Comments |
+|---------|---------|-----------|--------------|----------|
+| Q1 | 50–100 | 0.5–1 | 50 | Pilot phase; heavy product investment |
+| Q2 | 500–750 | 2–3 | 30–40 | Distributor ramp-up; government pilot |
+| Q3 | 2.5K–3.5K | 8–10 | 20–30 | Government contracts prepaid; distributor revenue grows |
+| Q4 | 5K+ | 10–15 | 15–20 (or breakeven) | Consolidation; Series A ready |
 
-**Risk 5 — Cash burn on field sales before scale (Medium, High impact)**
-- Mitigation: Go/no-go gate at Month 3 (if <6% field conversion, double down on inside sales)
+## Top 5 Risks & Mitigations — November 2026
+
+**Risk 1 — LEAD Market Dominance & IPO Momentum (High likelihood, High impact)**
+- Current Status: LEAD at ₹415Cr ARR, +30% YoY, planning 1,200 school acquisitions in 2026 + IPO FY28
+- Threat: Aggressive pricing discounts; bundled solutions lock-in; institutional relationships established
+- Mitigation: 
+  - Lock distributor partnerships early (Q1); long-term exclusivity in tier 2–3 city segments
+  - Focus on underserved budget segment (₹500–1,000 annual school budget) where LEAD has minimal presence
+  - Compete on speed (4–8 week onboarding vs. LEAD's 6–12 months) and teacher training quality
+  - Avoid direct confrontation in metro/tier-1 premium segment
+
+**Risk 2 — Government School Procurement Timing (High likelihood, Medium–High impact)**
+- Current Status: LEAD actively pursuing government contracts; Mint reported August 2025
+- Threat: If LEAD or Extramarks win large state tenders first, available slots shrink; long cycles favor established players
+- Mitigation:
+  - Prioritize government pilot in Q2 (not Q3); move fast to secure state education department champion
+  - Partner with education consultancies already embedded in state systems
+  - Target mid-tier states (not top 3) with smaller incumbent footprint (e.g., Rajasthan, Madhya Pradesh, Jharkhand)
+
+**Risk 3 — Extramarks Price War (High likelihood, Medium impact)**
+- Current Status: Extramarks has institutional footprint; CAC ₹10K–60K/student; pricing pressure from budget segment
+- Threat: Aggressive discounting could collapse unit economics for all players targeting budget schools
+- Mitigation:
+  - Establish distributor channel to lower CAC (₹5K–8K vs. direct's ₹40K+); make pricing war unwinnable for them
+  - Publish Teacher NPS quarterly; compete on outcomes, not price alone
+  - Lock distributor margins for 2–3 years to prevent channel defection
+
+**Risk 4 — Teacher Adoption at Scale (High likelihood, High impact)**
+- Current Status: Technology anxiety high in tier 2–3; COVID-era digital adoption fragmented; 60% of private schools have basic devices
+- Threat: Teacher resistance could stall product adoption; support costs scale linearly; quality variance across regions
+- Mitigation:
+  - Invest heavily in bundled teacher training (included in price, not add-on); 2-hour onboarding + weekly 15-min check-ins
+  - Build certified city trainer network; pay trainers commission on school onboarding and renewal
+  - Publish Teacher NPS quarterly; make it public accountability (competitors with delivery issues cannot credibly match)
+  - WhatsApp-based help desk (not email); respond within 2 hours
+
+**Risk 5 — Cash Burn Before Distributor Scale (Medium–High likelihood, High impact)**
+- Current Status: Distributor model requires upfront investment (recruitment, training, support, co-marketing); scale lag
+- Threat: Burn rate could spike Q1–Q2 without immediate revenue return; fundraising window narrows if growth flatlines
+- Mitigation:
+  - Set Go/No-Go gate at Month 2 (if <5 distributors recruited or <30 schools in pipeline, pivot to direct sales)
+  - Direct sales team targets premium schools only (high ACV, 6-month cycles acceptable); generates case studies for distributors
+  - Government contracts (if won) prepay 30–50%; cash flow improves Q3–Q4
+  - Target profitability on operations by Month 10 (before Series A, to reduce fundraising dependency)
 
 ## Top 5 Immediate Actions
 
