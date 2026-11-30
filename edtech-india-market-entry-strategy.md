@@ -236,18 +236,107 @@ Only company publishing quarterly Teacher NPS scores and school outcome data.
   - Government contracts (if won) prepay 30–50%; cash flow improves Q3–Q4
   - Target profitability on operations by Month 10 (before Series A, to reduce fundraising dependency)
 
-## Top 5 Immediate Actions
+## Top 5 Immediate Actions — November 2026 (Revised)
 
-1. **Week 1–2:** Run 20-school discovery call sprint (Jaipur, Nagpur, Coimbatore, Bhopal). Ask: biggest headache? EdTech regretted? What makes you try new provider?
+1. **Week 1–2:** Run 20-school discovery call sprint + 10 distributor prospect calls. Schools: "What's your current annual budget for external edtech? Who do you trust?" Distributors: "Which school segments do you serve? What's your margin requirement?"
 
-2. **Week 2–4:** Build NEP Readiness Audit (15 questions, Typeform, auto-gap report). Lead magnet + needs assessment.
+2. **Week 2–3:** Identify 3–5 textbook/ERP distributors per region (Jaipur, Pune, Nagpur, Lucknow). Approach via education consultancies already embedded with state departments.
 
-3. **Week 2–5:** Hire 2 city-based field sales reps. Prior school sales experience required (textbook, ERP, transport). Target: Jaipur + Nagpur.
+3. **Week 2–4:** Hire 1 Partnerships Manager (distributor-focused) + 1 Government Relations Manager. Must have prior school sales or education procurement experience.
 
-4. **Week 3–6:** Approach 3 CBSE Sahodaya chapters (Kolkata, Bhopal, Karnal) for presentation slots. One 20-min talk = 3–4 weeks cold outreach.
+4. **Week 3–6:** Secure 1–2 pilot school chains (50–100 schools). Offer Tier 2 Growth free Year 1 in exchange for: monthly learning outcome tracking, case study, video testimonial, Sahodaya recommendation.
 
-5. **Week 4–8:** Enroll 3–5 lighthouse schools. Offer Tier 2 Growth free Year 1 in exchange for: feedback, surveys, public sharing (quotes, case study, video).
+5. **Week 4–6:** Schedule meetings with 2–3 state education department officials (Deputy Director or Education Technology nodal officer). Pitch: "NCF 2023 alignment + outcome guarantees. Let's pilot in 1–2 districts." Budget: Visits to 2 state capitals.
 
 ---
 
-Trial Report — Market Entry Strategy Completed May 2026
+## Data Sources & November 2026 Market Research Update
+
+### Primary Research — WebSearch Summary
+
+**Market Size & Consolidation:**
+- India K-12 edtech market: USD 4.74B (Mordor Intelligence 2026)
+- Broader K-12 education market: USD 103B (2025), 11.57% CAGR
+- EdTech segment: 27.94% CAGR growth
+- Market funding peaked at USD 4.1B (2021), fell to USD 321M (2023) — consolidation phase active
+- K-12 EdTech: 51% of all edtech funding (2021–2026), USD 3.6B total (Tracxn)
+- Reference: [Tracxn — India's EdTech Sector Consolidation](https://india.entrepreneur.com/business-news/indias-edtech-sector-moves-from-funding-led-growth-to-model-led-consolidation-tracxn); [Mordor Intelligence — India K-12 Edtech Market](https://www.mordorintelligence.com/industry-reports/india-k-12-edtech-market)
+
+**LEAD School — Market Leader:**
+- AY 2025–26 ARR: ₹415Cr (+30% YoY); Operating revenue up 10% YoY
+- FY26 net loss: ₹34.5Cr (down 20% from prior year)
+- Operating EBITDA: Breakeven achieved
+- Growth drivers: 100% net revenue retention from existing schools; education-as-a-service (SaaS) model; fixed per-student annual fees
+- 2026 target: Add 1,200 schools; reach ~10,000 by end-2026
+- 2028 target: IPO planned
+- Government focus: Actively pursuing government school contracts (Mint, August 2025)
+- Product mix: 79% FY24 operating revenue from product sales (books, workbooks, smart classes); 21% from SaaS contracts
+- Reference: [Inc42 — LEAD FY26 Financials](https://inc42.com/buzz/lead-fy26-net-loss-dips-20-yoy-to-₹34-5-cr-operating-revenue-up-10/); [WhalesBook — LEAD 2026 Growth Plans](https://www.whalesbook.com/news/English/Tech/LEAD-Group-Eyes-1200-New-Schools-Plans-FY28-IPO/695e4b15ef4ed95f98014f85); [Mint — LEAD Government School Focus](https://www.magzter.com/en/stories/newspaper/Mint-New-Delhi/LEAD-TARGETS-GOVT-SCHOOL-CONTRACTS-BUYOUTS-FOR-GROWTH)
+
+**Extramarks — Challenges:**
+- Long institutional sales cycles (3–6 months)
+- High customer acquisition cost: ₹10,000–60,000 per student
+- Overpriced perception; saturation in metro schools
+- Institutional adoption slower than expected
+- Reference: [Business India — Extramarks Profile](https://businessindia.co/magazine/education/extramarks-goes-the-extra-mile-to-make-intelligent-schools)
+
+**S Chand/Mylestone:**
+- Mylestone pricing (dated): ₹1,400–4,000/student/year; ₹1L school implementation cost (teacher training, curriculum mapping)
+- Transitioning to PRISM LMS (publisher-led); slow rollout
+- NCF 2023 alignment new Mylestone (Nursery–Class 8) underway
+- Reference: [Inc42 — S Chand Edtech Strategy](https://inc42.com/features/how-legacy-publisher-s-chand-leveraged-startup-partnerships-for-its-multi-product-edtech-play/); [CXO Today — PRISM Launch](https://cxotoday.com/media-coverage/s-chand-launches-prism-indias-first-publisher-led-lms-putting-pedagogy-ahead-of-technology/)
+
+**Pearson India:**
+- Test-prep focus; small India presence relative to global footprint
+- Test-prep market size: Projected $9.07B (2021–2026)
+- Recent activity: Partnership with Infinity Learn on AI-driven test prep (2026)
+- Low institutional school fit
+- Reference: [YouStory — Pearson India Partnerships](https://yourstory.com/2024/06/pearson-draws-strength-from-partnerships-to-cater-to-unique-indian-market)
+
+**iDream/iPrep:**
+- Founded May 2016; K-12 digital learning platform (classes 1–12)
+- Curriculum-aligned content; English, Hindi, regional language support
+- Sells branded interactive flat panels (hardware play)
+- Reference: [iDream Education — Company Overview](https://www.idreameducation.org/aboutus)
+
+**EuroKids/Lighthouse Learning:**
+- Rebranded from EuroKids to Lighthouse Learning Group (early childhood + K-12)
+- Pre-K/early childhood focus (toddler, nursery, LKG, UKG)
+- Franchise network model; valued ~$1B (unverified)
+- Excludes 80% of market (grades 1–12)
+- Reference: [Expert Market Research — India Pre-School Market](https://www.expertmarketresearch.com/articles/top-india-pre-school-childcare-companies)
+
+**School Decision-Making Priorities:**
+- **Top priorities:** Learning outcomes; teacher training/capability; affordable pricing; infrastructure/device access; offline/low-bandwidth capability; local language support
+- **Infrastructure gaps:** 60% of private schools have computers; 40.8% have laptops; 34.6% have smart classrooms. Only 21.4% of government schools have desktops (IAMAI 2023–24 survey)
+- **Policy drivers:** NEP 2020 (mother-tongue instruction through Grade 5); NCERT alignment; state board variability
+- **Post-COVID:** Schools seeking to sustain digital adoption; fragmented COVID-era efforts created equity/access issues
+- **Tier 2–3 momentum:** Private schools in tier 2–3 cities increasingly adopting technology
+- Reference: [Wharton — India's Digital Education Future](https://knowledge.wharton.upenn.edu/article/indias-education-sector-moving-toward-a-digital-future/); [KPMG — Digital Integration in Public Schools](https://home.kpmg/in/en/home/insights/2022/08/digital-integration-catalysing-public-school-transformation.html)
+
+**Acquisition Channels:**
+- **Shift observed:** 70% direct sales → 30% by Year 3+; distributor/channel partners growing
+- **Distributor commission:** 15–25% of deal value
+- **CAC by channel:** Direct: ₹40K–60K/school; Distributor: ₹5K–10K/school
+- **Channel types:** School distributors (textbook/stationery suppliers), ERP resellers, school chains, education consultancies
+- **Example:** Eupheus Learning — 10,000 schools across 725+ cities; 280-person dedicated sales force
+- **Cost drivers:** Long sales cycles (3–9 months); cash flow management; customer acquisition highly variable by region
+- **Trend:** B2C tutoring declining (Byju's home visits abandoned); B2B institutional play accelerating
+- Reference: [RAYSolute — EdTech GTM Strategy](https://www.raysolute.com/edtech-india-go-to-market-schools.html); [Inc42 — Why EdTech Struggles to Sell Schools](https://inc42.com/resources/edtech-startups-and-schools); [YouStory — B2B EdTech Diversification](https://yourstory.com/2023/09/b2b-emerges-from-shadows-edtech-startups-diversify-offerings); [CXO Today — Eupheus Learning Scale](https://cxotoday.com/media-coverage/eupheus-learning-achieves-inr-225-crore-revenue-posts-4-ebitda-margin-in-fy24/)
+
+**Market Gaps — Tier 2–3 Cities & Underserved Segments:**
+- **Affordability gap:** Budget private schools operate on ₹500–1,000/year school budget; LEAD pricing (₹8K–12K/student) unsustainable
+- **Infrastructure barriers:** Rural areas 79% lack devices; tier 2–3 cities have unstable/insufficient connectivity
+- **Teacher training:** Underserved; most solutions neglect enablement; teacher digital literacy critical adoption lever
+- **Offline-first content:** Most platforms require continuous internet; rural connectivity fails frequently
+- **Government schools:** 1M+ schools underserved; emerging opportunity; policy support (Samagra Shiksha, STARS, ASPIRE) creating procurement channels
+- **Budget school financial stress:** COVID recovery slow; many budget private schools at risk of closure if unable to withstand repeated financial shocks
+- **Subscription model success:** Subscription-based model most successful in Tier III–IV cities (vs. one-time purchases)
+- Reference: [BrainFeed Magazine — Tier 2–3 Education Divide](https://brainfeedmagazine.com/bridging-the-urban-rural-education-divide-the-ground-realities-of-tier-2-and-tier-3-schools/); [Digital Learning Magazine — Tier 2–3 Growth Driver](https://digitallearning.eletsonline.com/?p=102654); [Entrepreneur India — EdTech Role in Equitable Education](https://education world.in/edtech-as-indias-pathway-to-equitable-high-quality-education-for-all/)
+
+---
+
+**Document Version:** 2.0 (November 30, 2026 — Market Consolidation Phase)  
+**Previous:** 1.0 (May 2026 — Pre-launch)  
+**Next Review:** February 2027 (after Q1 distributor recruitment results)  
+**Recommendation:** Execute distributor GTM immediately; validate 25%+ learning gains by Month 2; go/no-go gate Month 3 on distributor recruits
