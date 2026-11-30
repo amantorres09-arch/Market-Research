@@ -1,0 +1,1773 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India K-12 School Services - Market Entry Report 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+            line-height: 1.6;
+            color: #2c3e50;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 20px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            body {
+                background: linear-gradient(135deg, #1a1f2e 0%, #16213e 100%);
+                color: #ecf0f1;
+            }
+            .card, .section-header, table {
+                background-color: #2d3748;
+                border-color: #4a5568;
+            }
+            table th {
+                background-color: #1a202c;
+                color: #e2e8f0;
+            }
+            table tr:nth-child(even) {
+                background-color: #1a202c;
+            }
+            .metric-box {
+                background: linear-gradient(135deg, #2d3748, #1a202c);
+            }
+            .gap-box {
+                background: linear-gradient(135deg, #2d3748, #1a202c);
+                border-left-color: #667eea;
+            }
+            .pillar-box {
+                background: linear-gradient(135deg, #2d3748, #1a202c);
+                border-left-color: #f093fb;
+            }
+            .action-box {
+                background: linear-gradient(135deg, #2d3748, #1a202c);
+            }
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .container {
+                background: #2d3748;
+                box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+            }
+        }
+
+        /* Header Section */
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+            margin-bottom: 5px;
+        }
+
+        .report-date {
+            font-size: 0.9em;
+            opacity: 0.85;
+            margin-top: 10px;
+        }
+
+        /* Content Area */
+        .content {
+            padding: 40px;
+        }
+
+        .section {
+            margin-bottom: 50px;
+        }
+
+        .section-title {
+            font-size: 1.8em;
+            font-weight: 700;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+            color: #667eea;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .section-title {
+                color: #a0aec0;
+                border-bottom-color: #667eea;
+            }
+        }
+
+        .subsection-title {
+            font-size: 1.3em;
+            font-weight: 600;
+            margin-top: 25px;
+            margin-bottom: 15px;
+            color: #764ba2;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .subsection-title {
+                color: #b794f6;
+            }
+        }
+
+        /* Cards and Boxes */
+        .card {
+            background: #f8f9fa;
+            border-left: 4px solid #667eea;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-radius: 8px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .card {
+                background: #2d3748;
+                border-left-color: #667eea;
+            }
+        }
+
+        .card strong {
+            color: #764ba2;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .card strong {
+                color: #b794f6;
+            }
+        }
+
+        /* Executive Summary Grid */
+        .summary-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+
+        .summary-box {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.1);
+        }
+
+        .summary-box h3 {
+            font-size: 0.9em;
+            font-weight: 600;
+            opacity: 0.95;
+            margin-bottom: 10px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .summary-box .value {
+            font-size: 1.8em;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .summary-box p {
+            font-size: 0.95em;
+            line-height: 1.5;
+            opacity: 0.9;
+        }
+
+        /* Tables */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            table {
+                background: #2d3748;
+            }
+        }
+
+        table th {
+            background-color: #667eea;
+            color: white;
+            padding: 15px;
+            text-align: left;
+            font-weight: 600;
+            font-size: 0.95em;
+        }
+
+        table td {
+            padding: 12px 15px;
+            border-bottom: 1px solid #e9ecef;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            table td {
+                border-bottom-color: #4a5568;
+            }
+        }
+
+        table tr:hover {
+            background-color: #f5f7fa;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            table tr:hover {
+                background-color: #3f474d;
+            }
+        }
+
+        table tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+
+        /* Metric Boxes */
+        .metric-box {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border: 2px solid #667eea;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+
+        .metric-item {
+            text-align: center;
+        }
+
+        .metric-label {
+            font-size: 0.85em;
+            color: #666;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.3px;
+            margin-bottom: 8px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .metric-label {
+                color: #a0aec0;
+            }
+        }
+
+        .metric-value {
+            font-size: 1.8em;
+            font-weight: 700;
+            color: #667eea;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .metric-value {
+                color: #a0aec0;
+            }
+        }
+
+        /* Gap Boxes */
+        .gap-box {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-left: 5px solid #667eea;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .gap-title {
+            font-weight: 700;
+            color: #764ba2;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .gap-title {
+                color: #b794f6;
+            }
+        }
+
+        .gap-evidence {
+            font-size: 0.95em;
+            color: #555;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .gap-evidence {
+                color: #cbd5e0;
+            }
+        }
+
+        .gap-opportunity {
+            background: rgba(102, 126, 234, 0.1);
+            padding: 12px;
+            border-radius: 6px;
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .gap-opportunity {
+                background: rgba(102, 126, 234, 0.2);
+                color: #a0aec0;
+            }
+        }
+
+        /* Pillar Boxes */
+        .pillar-box {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-left: 5px solid #f093fb;
+            padding: 20px;
+            margin: 20px 0;
+            border-radius: 8px;
+        }
+
+        .pillar-title {
+            font-weight: 700;
+            color: #d946ef;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .pillar-title {
+                color: #f687b3;
+            }
+        }
+
+        .pillar-desc {
+            font-size: 0.95em;
+            color: #555;
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .pillar-desc {
+                color: #cbd5e0;
+            }
+        }
+
+        .pillar-proof {
+            background: rgba(240, 147, 251, 0.1);
+            padding: 10px;
+            border-radius: 6px;
+            font-size: 0.9em;
+            color: #d946ef;
+            font-style: italic;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .pillar-proof {
+                background: rgba(240, 147, 251, 0.2);
+                color: #f687b3;
+            }
+        }
+
+        /* Pricing Tiers */
+        .pricing-tiers {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .pricing-tier {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.1);
+        }
+
+        .tier-name {
+            font-weight: 700;
+            font-size: 1.1em;
+            margin-bottom: 8px;
+        }
+
+        .tier-price {
+            font-size: 1.3em;
+            font-weight: 600;
+            margin-bottom: 10px;
+            opacity: 0.95;
+        }
+
+        .tier-includes {
+            font-size: 0.85em;
+            line-height: 1.5;
+            opacity: 0.9;
+        }
+
+        /* Roadmap */
+        .roadmap {
+            margin: 20px 0;
+        }
+
+        .phase {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-left: 5px solid #667eea;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        .phase-title {
+            font-weight: 700;
+            color: #764ba2;
+            margin-bottom: 12px;
+            font-size: 1.1em;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .phase-title {
+                color: #b794f6;
+            }
+        }
+
+        .phase-items {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+            margin-top: 12px;
+        }
+
+        .phase-item {
+            background: white;
+            padding: 12px;
+            border-radius: 6px;
+            font-size: 0.9em;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .phase-item {
+                background: #1a202c;
+                color: #cbd5e0;
+            }
+        }
+
+        .item-label {
+            font-weight: 600;
+            color: #667eea;
+            font-size: 0.8em;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .item-label {
+                color: #a0aec0;
+            }
+        }
+
+        /* Risk Boxes */
+        .risk-box {
+            background: linear-gradient(135deg, #fff5f5, #ffe2e2);
+            border-left: 5px solid #ef4444;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .risk-box {
+                background: rgba(239, 68, 68, 0.1);
+                border-left-color: #ef4444;
+            }
+        }
+
+        .risk-title {
+            font-weight: 700;
+            color: #dc2626;
+            margin-bottom: 8px;
+            font-size: 1.05em;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .risk-title {
+                color: #fca5a5;
+            }
+        }
+
+        .risk-desc {
+            font-size: 0.9em;
+            color: #555;
+            margin-bottom: 8px;
+            line-height: 1.5;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .risk-desc {
+                color: #cbd5e0;
+            }
+        }
+
+        .risk-mitigation {
+            background: rgba(220, 38, 38, 0.1);
+            padding: 10px;
+            border-radius: 6px;
+            font-size: 0.85em;
+            color: #991b1b;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .risk-mitigation {
+                background: rgba(220, 38, 38, 0.2);
+                color: #fca5a5;
+            }
+        }
+
+        /* Action Boxes */
+        .action-box {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            border-left: 5px solid #10b981;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        .action-number {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 28px;
+            font-weight: 700;
+            margin-right: 12px;
+            font-size: 0.9em;
+        }
+
+        .action-title {
+            font-weight: 700;
+            color: #047857;
+            font-size: 1.05em;
+            display: inline;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .action-title {
+                color: #6ee7b7;
+            }
+        }
+
+        .action-desc {
+            font-size: 0.9em;
+            color: #555;
+            margin-top: 10px;
+            line-height: 1.6;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .action-desc {
+                color: #cbd5e0;
+            }
+        }
+
+        /* Lists */
+        ul, ol {
+            margin-left: 25px;
+            margin-bottom: 15px;
+        }
+
+        li {
+            margin-bottom: 10px;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        .footer {
+            background: #f8f9fa;
+            padding: 20px 40px;
+            text-align: center;
+            color: #666;
+            font-size: 0.9em;
+            border-top: 1px solid #e9ecef;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .footer {
+                background: #1a202c;
+                border-top-color: #4a5568;
+                color: #a0aec0;
+            }
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            .header {
+                padding: 25px;
+            }
+
+            .header h1 {
+                font-size: 1.8em;
+            }
+
+            .content {
+                padding: 20px;
+            }
+
+            .section-title {
+                font-size: 1.3em;
+            }
+
+            .summary-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .metric-box {
+                grid-template-columns: 1fr;
+            }
+
+            .pricing-tiers {
+                grid-template-columns: 1fr;
+            }
+
+            .phase-items {
+                grid-template-columns: 1fr;
+            }
+
+            table {
+                font-size: 0.9em;
+            }
+
+            table th, table td {
+                padding: 10px;
+            }
+        }
+
+        .highlight {
+            background-color: rgba(102, 126, 234, 0.1);
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            .highlight {
+                background-color: rgba(102, 126, 234, 0.2);
+                color: #a0aec0;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>India K-12 School Services</h1>
+            <p>Competitive Intelligence & Market Entry Strategy</p>
+            <div class="report-date">Report Date: November 30, 2026 | Research Period: May 2026</div>
+        </div>
+
+        <!-- Main Content -->
+        <div class="content">
+            <!-- Section 1: Executive Summary -->
+            <div class="section">
+                <h2 class="section-title">1. Executive Summary</h2>
+
+                <div class="summary-grid">
+                    <div class="summary-box">
+                        <h3>Market Opportunity</h3>
+                        <div class="value">USD 103B</div>
+                        <p>K-12 education market size (2025) with EdTech growing at 27.94% CAGR. 1.5M schools, 260M students—even largest player has <1% penetration.</p>
+                    </div>
+                    <div class="summary-box">
+                        <h3>Key Demand Driver</h3>
+                        <div class="value">NEP 2020</div>
+                        <p>National Education Policy mandating competency-based learning, bilingual instruction, and experiential pedagogy. Forcing schools to seek external partners.</p>
+                    </div>
+                    <div class="summary-box">
+                        <h3>Market Gap</h3>
+                        <div class="value">150K-200K</div>
+                        <p>Tier-2/3 schools with zero credible partner in budget ceiling (INR 500–2,500/student/year). Largest unserved segment in market.</p>
+                    </div>
+                    <div class="summary-box">
+                        <h3>Go-To-Market Strategy</h3>
+                        <div class="value">Modular</div>
+                        <p>"Start Small, Grow With Us" model. Schools choose one module, pay only for that, add more on own terms. Removes adoption barrier post-BYJU's.</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <strong>Primary Competitors (Top 5):</strong>
+                    <ul>
+                        <li><strong>LEAD School:</strong> 9,000+ schools, 3.5M students, Rs 350-370Cr FY24 revenue, Unicorn (USD 1.1B). Full integrated stack for affordable private schools.</li>
+                        <li><strong>Next Education:</strong> 18,000+ schools (largest reach), 12M students. Modular content + ERP + LMS. M&A offer April 2025.</li>
+                        <li><strong>XSEED Education:</strong> 2M+ students, USD 20M funded. Premium pedagogy, highest pricing (Rs 1-5L/school). Books cost Rs 4,000+/child.</li>
+                        <li><strong>Tata ClassEdge:</strong> Tata-backed, 2,000+ schools, hardware-bundled model. Documented lock-in issues.</li>
+                        <li><strong>iDream Education:</strong> 2,000+ schools, 500K+ students. Offline-first, multilingual, most transparent pricing.</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <strong>Recommended Entry Wedge:</strong><br>
+                    Focus on 150K-200K small Tier-2/3 schools at INR 500–2,500/student/year budget. No credible provider currently serves this segment. At INR 800/student/year across 200-student school = INR 1.6L ARR per school. 5,000 schools = INR 80 crore ARR market potential.
+                </div>
+            </div>
+
+            <!-- Section 2: Market Landscape Dashboard -->
+            <div class="section">
+                <h2 class="section-title">2. Market Landscape Dashboard</h2>
+
+                <h3 class="subsection-title">Market Size & Growth Drivers</h3>
+                <div class="metric-box">
+                    <div class="metric-item">
+                        <div class="metric-label">K-12 Education Market</div>
+                        <div class="metric-value">USD 103B</div>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-label">EdTech CAGR (2025-2035)</div>
+                        <div class="metric-value">27.94%</div>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-label">Total K-12 Schools</div>
+                        <div class="metric-value">1.5M</div>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-label">Student Population</div>
+                        <div class="metric-value">260M</div>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-label">Private School Share</div>
+                        <div class="metric-value">40% (600K)</div>
+                    </div>
+                    <div class="metric-item">
+                        <div class="metric-label">Largest Player Penetration</div>
+                        <div class="metric-value">&lt;1%</div>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">Competitor Overview Table</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Company</th>
+                            <th>Schools Served</th>
+                            <th>Students Reached</th>
+                            <th>Revenue (Latest)</th>
+                            <th>Positioning</th>
+                            <th>Funding Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Next Education</strong></td>
+                            <td>18,000+</td>
+                            <td>12M</td>
+                            <td>Not disclosed</td>
+                            <td>Modular content + ERP + LMS</td>
+                            <td>M&A offer (Apr 2025)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>LEAD School</strong></td>
+                            <td>9,000+</td>
+                            <td>3.5M</td>
+                            <td>Rs 350-370 Cr (FY24)</td>
+                            <td>Full integrated stack, affordable</td>
+                            <td>Unicorn (USD 1.1B)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>XSEED Education</strong></td>
+                            <td>Not disclosed</td>
+                            <td>2M+</td>
+                            <td>SGD 12.1M (FY23)</td>
+                            <td>Premium pedagogy, books model</td>
+                            <td>USD 20M funded</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tata ClassEdge</strong></td>
+                            <td>2,000+</td>
+                            <td>28,000+ classrooms</td>
+                            <td>Not disclosed</td>
+                            <td>Hardware-bundled, Tata brand</td>
+                            <td>Tata-backed (Corporate)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>iDream Education</strong></td>
+                            <td>2,000+</td>
+                            <td>500K+</td>
+                            <td>INR 12.4 Cr (FY25)</td>
+                            <td>Offline-first, multilingual, transparent</td>
+                            <td>Bootstrapped</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">Geographic & Market Segmentation</h3>
+                <div class="card">
+                    <strong>Tier-1 Cities (Premium Segment):</strong><br>
+                    LEAD and XSEED target English-medium private schools in metros. High service adoption, branded procurement. LEAD pricing: Rs 1,400-3,000/student.
+                </div>
+                <div class="card">
+                    <strong>Tier-2/3 Cities (Growth Frontier):</strong><br>
+                    North India, UP, Maharashtra most active. Schools operate at lower budgets (INR 500-2,500/student/year). Vernacular-medium schools predominant. Currently underserved by all 5 major players.
+                </div>
+                <div class="card">
+                    <strong>Key Trend:</strong><br>
+                    B2B EdTech outperforming B2C post-BYJU's collapse. Institutional revenue model is more durable. Investors now prefer B2B plays. School services are a decade-long growth runway—even if 5,000 schools are added annually, it takes 20-30 years to saturate.
+                </div>
+            </div>
+
+            <!-- Section 3: Services & Pricing Comparison -->
+            <div class="section">
+                <h2 class="section-title">3. Services & Pricing Comparison</h2>
+
+                <h3 class="subsection-title">Pricing Models & Price Ranges</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Company</th>
+                            <th>Pricing Model</th>
+                            <th>Price Range</th>
+                            <th>Implied Per-Student</th>
+                            <th>Contract Length</th>
+                            <th>Transparency</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>LEAD School</strong></td>
+                            <td>Per-student subscription</td>
+                            <td>Rs 1,400-3,000</td>
+                            <td>Rs 1,800 (headline)</td>
+                            <td>Annual</td>
+                            <td>Low (negotiated)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Next Education</strong></td>
+                            <td>Per-school flat fee</td>
+                            <td>Rs 3-12 lakh</td>
+                            <td>Rs 1,500-2,400</td>
+                            <td>1-3 years</td>
+                            <td>Low (negotiated)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>XSEED Education</strong></td>
+                            <td>License + materials</td>
+                            <td>Rs 1-5 lakh + books</td>
+                            <td>Rs 2,000-5,000</td>
+                            <td>Annual</td>
+                            <td>Very Low (negotiated)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tata ClassEdge</strong></td>
+                            <td>Hardware-bundled</td>
+                            <td>Rs 5 lakh-80 lakh</td>
+                            <td>Rs 500-2,000</td>
+                            <td>3-5 years</td>
+                            <td>Low (negotiated)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>iDream Education</strong></td>
+                            <td>Modular/flexible</td>
+                            <td>Rs 8K-5 lakh</td>
+                            <td>Rs 300-800</td>
+                            <td>1yr-lifetime</td>
+                            <td>Partial (published)</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">Feature Comparison Matrix</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Feature Category</th>
+                            <th>LEAD</th>
+                            <th>Next Edu</th>
+                            <th>XSEED</th>
+                            <th>Tata</th>
+                            <th>iDream</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Curriculum Replacement</strong></td>
+                            <td>Yes</td>
+                            <td>Partial</td>
+                            <td>Overlay K-8</td>
+                            <td>No</td>
+                            <td>No</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Printed Materials</strong></td>
+                            <td>Yes</td>
+                            <td>Yes</td>
+                            <td>Yes</td>
+                            <td>No</td>
+                            <td>No</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Teacher Training</strong></td>
+                            <td>High</td>
+                            <td>Moderate</td>
+                            <td>High</td>
+                            <td>Moderate</td>
+                            <td>Low</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Student App</strong></td>
+                            <td>Yes</td>
+                            <td>Yes</td>
+                            <td>Yes</td>
+                            <td>Limited</td>
+                            <td>Yes</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Adaptive Learning</strong></td>
+                            <td>Partial</td>
+                            <td>Partial</td>
+                            <td>No</td>
+                            <td>No</td>
+                            <td>Yes (PAL)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Hardware Bundled</strong></td>
+                            <td>No</td>
+                            <td>No</td>
+                            <td>No</td>
+                            <td>Yes</td>
+                            <td>Optional</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ERP/Management</strong></td>
+                            <td>Basic</td>
+                            <td>Full</td>
+                            <td>Basic</td>
+                            <td>Basic</td>
+                            <td>No</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Modular Pricing</strong></td>
+                            <td>No</td>
+                            <td>Partial</td>
+                            <td>Partial</td>
+                            <td>No</td>
+                            <td>Yes</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Published Pricing</strong></td>
+                            <td>No</td>
+                            <td>No</td>
+                            <td>No</td>
+                            <td>No</td>
+                            <td>Partial</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">Critical Pricing Insights</h3>
+                <div class="card">
+                    <strong>Insight 1 — XSEED Workbook Cost is Barrier to Entry:</strong><br>
+                    Parents report Rs 4,000+/child for primary workbooks—more than some schools' entire external services budget. This is the loudest public pricing complaint across all five vendors and a major adoption barrier.
+                </div>
+                <div class="card">
+                    <strong>Insight 2 — Tata ClassEdge Lock-In Risk:</strong><br>
+                    Hardware-software dependency creates severe switching costs. Documented case: school paid Rs 21 lakh with promised ownership, company reclaimed hardware at contract end. Major trust issue in Tier-2 market.
+                </div>
+                <div class="card">
+                    <strong>Insight 3 — LEAD's Realised ASP Much Lower Than Headline:</strong><br>
+                    Headline: Rs 1,400-2,300/student. Realised ASP (FY24 revenue ÷ students): ~Rs 700/student. 60-70% gap suggests heavy discounting or book revenue cannibalization.
+                </div>
+                <div class="card">
+                    <strong>Insight 4 — iDream is Market's Most Transparent:</strong><br>
+                    Publishes transparent pricing (Rs 8,000-10,000/classroom/year) and offers unique lifetime license option. Only vendor publishing education materials pricing publicly.
+                </div>
+                <div class="card">
+                    <strong>Insight 5 — Zero Public Pricing is Structural:</strong><br>
+                    All five use school-by-school negotiation. Favors vendors, disadvantages schools—especially small schools without procurement experience. <span class="highlight">Major opportunity for transparency</span>.
+                </div>
+            </div>
+
+            <!-- Section 4: Reputation & Reviews Analysis -->
+            <div class="section">
+                <h2 class="section-title">4. Reputation & Reviews Analysis</h2>
+
+                <h3 class="subsection-title">Review Platform Landscape (Critical Finding)</h3>
+                <div class="card">
+                    <strong>Google Institution Reviews Removed April 2025:</strong><br>
+                    Google removed school institution review profiles in April 2025, but vendor profiles remain eligible. None of the five competitors have built meaningful review presence. This creates a first-mover advantage opportunity.
+                </div>
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Company</th>
+                            <th>Google Business</th>
+                            <th>Software Suggest</th>
+                            <th>Techjockey</th>
+                            <th>JustDial</th>
+                            <th>Overall Presence</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>LEAD School</strong></td>
+                            <td>Not built</td>
+                            <td>Not listed</td>
+                            <td>Not listed</td>
+                            <td>Minimal</td>
+                            <td>Very Low</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Next Education</strong></td>
+                            <td>Not built</td>
+                            <td>Listed (ERP)</td>
+                            <td>Not listed</td>
+                            <td>3.7/5 (103 ratings)</td>
+                            <td>Very Low</td>
+                        </tr>
+                        <tr>
+                            <td><strong>XSEED</strong></td>
+                            <td>Not built</td>
+                            <td>Not listed</td>
+                            <td>Not listed</td>
+                            <td>44 ratings (local)</td>
+                            <td>Very Low</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tata ClassEdge</strong></td>
+                            <td>Not built</td>
+                            <td>Listed</td>
+                            <td>Listed</td>
+                            <td>Minimal</td>
+                            <td>Low</td>
+                        </tr>
+                        <tr>
+                            <td><strong>iDream</strong></td>
+                            <td>Not built</td>
+                            <td>Not listed</td>
+                            <td>Not listed</td>
+                            <td>Not tracked</td>
+                            <td>Very Low</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">Customer Perception Themes</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Company</th>
+                            <th>Key Praise Points</th>
+                            <th>Key Complaint Themes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>LEAD</strong></td>
+                            <td>Full-stack integration; performance guarantees; unicorn brand</td>
+                            <td>Customer service unavailable after 6pm; app bugs; aggressive marketing</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Next Education</strong></td>
+                            <td>Good curriculum mapping; support availability; social proof from scale</td>
+                            <td>Post-sale support dropout; high-pressure sales; staff turnover</td>
+                        </tr>
+                        <tr>
+                            <td><strong>XSEED</strong></td>
+                            <td>Independent thinking in students; conceptual learning; teacher confidence</td>
+                            <td>Quality vs. growth trade-offs; rigid lesson plans; high cost</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tata ClassEdge</strong></td>
+                            <td>Tata brand trust; study material quality; ease of use</td>
+                            <td>Contract misrepresentation on hardware ownership; no offline access</td>
+                        </tr>
+                        <tr>
+                            <td><strong>iDream</strong></td>
+                            <td>Student engagement; multilingual support; measurable outcomes (30% pass rate improvement)</td>
+                            <td>Too few reviews to pattern; limited brand awareness</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">Three Major Reputation Gaps Identified</h3>
+                <div class="gap-box">
+                    <div class="gap-title">Gap 1: No Third-Party Review Presence</div>
+                    <div class="gap-evidence">
+                        No competitor owns meaningful presence on Software Suggest, Techjockey, Capterra, or EdTech Impact. These are the platforms school principals actually check.
+                    </div>
+                    <div class="gap-opportunity">
+                        First 10 reviews on Software Suggest puts you ahead of all incumbents. 90-day window is time-critical for establishing first-mover advantage.
+                    </div>
+                </div>
+
+                <div class="gap-box">
+                    <div class="gap-title">Gap 2: No Case Study Framework</div>
+                    <div class="gap-evidence">
+                        All competitors focus on student learning outcomes. Zero focus on school owner concerns: enrolment impact, parent satisfaction, fee realisation, board performance.
+                    </div>
+                    <div class="gap-opportunity">
+                        Publish 1 case study per month × 12 months. More than all 5 competitors combined. Frame as: "How XYZ School Improved Admission by 25% Using [Product]"
+                    </div>
+                </div>
+
+                <div class="gap-box">
+                    <div class="gap-title">Gap 3: Post-Sale Support is Universal Weak Point</div>
+                    <div class="gap-evidence">
+                        LEAD: unavailable after 6pm. Next Education: support dropout after sale. Tata ClassEdge: no post-deployment backing. No vendor has published SLA or dedicated support contact.
+                    </div>
+                    <div class="gap-opportunity">
+                        Published "4-hour response SLA" with named support head becomes genuine differentiator. Post-sale support is #1 adoption barrier post-BYJU's.
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">90-Day Reputation Wins Roadmap</h3>
+                <div class="card">
+                    <strong>Win 1 (Days 1-30): Platform Presence</strong><br>
+                    Register on Software Suggest, Techjockey, Capterra, EdTech Impact. Get 10 reviews from pilot schools. Immediately ahead of top competitors.
+                </div>
+                <div class="card">
+                    <strong>Win 2 (Days 31-60): Search Ranking</strong><br>
+                    Publish 2 case studies as indexed web pages with specific metrics. Target to begin Google ranking within 60-90 days for keywords like "NEP 2020 compliant edtech," "school services tier-2."
+                </div>
+                <div class="card">
+                    <strong>Win 3 (Days 61-90): Social Proof</strong><br>
+                    Collect 5 principal video testimonials (60-90 sec WhatsApp videos). Outperforms all produced brochures. High approval when testimonials are drafted using their own words (70-80% vs. 20% for blank-page requests).
+                </div>
+
+                <h3 class="subsection-title">Year 1 Review Targets</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Month</th>
+                            <th>Google Reviews</th>
+                            <th>Software Suggest</th>
+                            <th>Techjockey</th>
+                            <th>Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Month 1</strong></td>
+                            <td>3</td>
+                            <td>5</td>
+                            <td>3</td>
+                            <td>11</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Month 2</strong></td>
+                            <td>5</td>
+                            <td>5</td>
+                            <td>3</td>
+                            <td>13</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Month 3</strong></td>
+                            <td>5</td>
+                            <td>5</td>
+                            <td>4</td>
+                            <td>14</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Months 4-6 (avg/mo)</strong></td>
+                            <td>4</td>
+                            <td>3</td>
+                            <td>2</td>
+                            <td>9</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Months 7-12 (avg/mo)</strong></td>
+                            <td>5</td>
+                            <td>3</td>
+                            <td>2</td>
+                            <td>10</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Year 1 Total</strong></td>
+                            <td>60 (4.4+ rating)</td>
+                            <td>36</td>
+                            <td>24</td>
+                            <td>120</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="card">
+                    <strong>India-Specific Credibility Signals (Priority Order):</strong>
+                    <ol>
+                        <li>"Data Stored in India" badge (post-DPDPA 2023)</li>
+                        <li>NEP 2020 Alignment label</li>
+                        <li>CBSE/ICSE Compatibility document</li>
+                        <li>DPIIT / Startup India recognition</li>
+                        <li>Regional language support (Hindi, Tamil, Telugu, etc.)</li>
+                        <li>School association endorsement logo</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- Section 5: Market Entry Strategy -->
+            <div class="section">
+                <h2 class="section-title">5. Market Entry Strategy</h2>
+
+                <div class="card">
+                    <strong>Entry Wedge Summary:</strong><br>
+                    Focus on 150,000-200,000 small Tier-2/3 schools with zero credible partner in budget ceiling (INR 500–2,500/student/year). This is the entry wedge. Modular model defeats lock-in. NEP 2020 urgency creates immediate conversation starter.
+                </div>
+
+                <h3 class="subsection-title">Three Market Gaps Identified</h3>
+
+                <div class="gap-box">
+                    <div class="gap-title">Market Gap #1: Affordable Full-Service Partnership (HIGHEST PRIORITY)</div>
+                    <div class="gap-evidence">
+                        India K-12 market: USD 103B (2025), growing 11.57% CAGR. Tier-2/3 schools budget: INR 500–2,500/student/year max. XSEED books alone: INR 4,000+/child. No credible full-service provider currently serves this segment.
+                    </div>
+                    <div class="gap-opportunity">
+                        Market opportunity: At INR 800/student/year across 200-student school = INR 1.6 lakh ARR per school. 5,000 schools = INR 80 crore ARR market. Zero credible competitor in this price segment.
+                    </div>
+                </div>
+
+                <div class="gap-box">
+                    <div class="gap-title">Market Gap #2: Modular Adoption vs. Full-School Lock-In</div>
+                    <div class="gap-evidence">
+                        LEAD/Next Education require full-stack upfront commitment. Post-BYJU's, principals saw locked-in platforms fail and support vanish overnight. No player offers genuine modular, transparent per-service pricing. Switching cost prevents adoption.
+                    </div>
+                    <div class="gap-opportunity">
+                        "Start small, add more" model removes adoption barrier. Schools buy one module, experience value, upsell naturally to additional modules. Proof point: 10 pilot schools on single modules, track % requesting second module within 6 months.
+                    </div>
+                </div>
+
+                <div class="gap-box">
+                    <div class="gap-title">Market Gap #3: NEP 2020 Compliance + Vernacular Content</div>
+                    <div class="gap-evidence">
+                        NEP mandates mother-tongue instruction through Grade 5. Only 22.9% of Grade 5 students in vernacular schools read English sentences. LEAD/XSEED deliver English-medium content, misaligned with NEP vernacular mandate. No premium provider delivers bilingual content at scale in tier-2/3 market.
+                    </div>
+                    <div class="gap-opportunity">
+                        "NEP Compliance in 60 Days" positioning (curriculum mapping + bilingual content + teacher training). No incumbent owns this. Retrofitting bilingual pedagogy across competitor libraries is 18-24 month project—you can move faster.
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">Three Differentiation Pillars</h3>
+
+                <div class="pillar-box">
+                    <div class="pillar-title">Pillar 1: "Start Small, Grow With Us"</div>
+                    <div class="pillar-desc">
+                        Schools choose exactly what they need, pay only for that, add more on their own terms. Modular pricing removes the #1 adoption barrier: fear of lock-in post-BYJU's.
+                    </div>
+                    <div class="pillar-proof">
+                        Why incumbents can't copy: Unit economics built around full-school contracts. Fragmenting cannibalizes ACV. Proof point: 10 pilot schools on single modules, track % requesting second module within 6 months.
+                    </div>
+                </div>
+
+                <div class="pillar-box">
+                    <div class="pillar-title">Pillar 2: NEP 2020 Compliance Partner</div>
+                    <div class="pillar-desc">
+                        "From Anxious to Ready in 60 Days." The only service explicitly built for NEP 2020 mandate (mother-tongue instruction, competency-based learning, bilingual content).
+                    </div>
+                    <div class="pillar-proof">
+                        Why incumbents can't copy: Retrofitting bilingual pedagogy across libraries is 18-24 month project. You can offer it now. Proof point: 3-5 schools with documented outcome improvements published as case studies within 90 days.
+                    </div>
+                </div>
+
+                <div class="pillar-box">
+                    <div class="pillar-title">Pillar 3: Published Teacher NPS & Outcome Data</div>
+                    <div class="pillar-desc">
+                        Only company publishing quarterly Teacher NPS scores and school outcome data publicly. Transparency becomes brand differentiator in low-trust post-BYJU's environment.
+                    </div>
+                    <div class="pillar-proof">
+                        Why incumbents can't copy: Public accountability. Incumbents with delivery issues (Next Education: 34% employee recommendation) cannot credibly adopt. Proof point: Publish baseline Teacher NPS by Month 3 to signal commitment. Target: 7.0+ within 6 months.
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">Recommended Pricing Tiers</h3>
+                <div class="pricing-tiers">
+                    <div class="pricing-tier">
+                        <div class="tier-name">Tier 0: Starter</div>
+                        <div class="tier-price">Free</div>
+                        <div class="tier-includes">NEP audit + intro workshop. Lead magnet.</div>
+                    </div>
+                    <div class="pricing-tier">
+                        <div class="tier-name">Tier 1: Essentials</div>
+                        <div class="tier-price">Rs 599-799</div>
+                        <div class="tier-includes">Teacher training (4x/yr) + NEP guide + support. For 100-250 students.</div>
+                    </div>
+                    <div class="pricing-tier">
+                        <div class="tier-name">Tier 2: Growth</div>
+                        <div class="tier-price">Rs 999-1,299</div>
+                        <div class="tier-includes">Essentials + bilingual content + parent app + analytics. For 200-500 students.</div>
+                    </div>
+                    <div class="pricing-tier">
+                        <div class="tier-name">Tier 3: Complete</div>
+                        <div class="tier-price">Rs 1,599-1,999</div>
+                        <div class="tier-includes">Growth + LMS + smart class + assessments + success manager. For 400-800 students.</div>
+                    </div>
+                    <div class="pricing-tier">
+                        <div class="tier-name">Tier 4: Enterprise</div>
+                        <div class="tier-price">Rs 2,000-3,500+</div>
+                        <div class="tier-includes">White-label + custom curriculum + multi-board. For large/chain schools.</div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <strong>Positioning:</strong> 30-55% below LEAD/XSEED for comparable coverage. At Tier 2, you're at INR 1,000-1,300/student/year vs. XSEED at Rs 2,000-5,000/student + Rs 4,000+ books.
+                </div>
+
+                <h3 class="subsection-title">Go-to-Market Channel Priority</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Channel</th>
+                            <th>Effort Level</th>
+                            <th>Est. CAC</th>
+                            <th>Conversion Rate</th>
+                            <th>Primary Target</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Field Sales — Tier-2 Clusters</strong></td>
+                            <td>High</td>
+                            <td>Rs 8-15K</td>
+                            <td>8-12%</td>
+                            <td>Direct school sales, relationship-driven</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Inside Sales — WhatsApp</strong></td>
+                            <td>Medium</td>
+                            <td>Rs 4-8K</td>
+                            <td>4-7%</td>
+                            <td>Jaipur, Nagpur, tier-2 clusters</td>
+                        </tr>
+                        <tr>
+                            <td><strong>CBSE Sahodaya Associations</strong></td>
+                            <td>Medium</td>
+                            <td>Rs 2-5K</td>
+                            <td>10-18%</td>
+                            <td>Multi-school referrals from association endorsement</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Digital Ads + LinkedIn</strong></td>
+                            <td>Medium</td>
+                            <td>Rs 3-7K</td>
+                            <td>2-4%</td>
+                            <td>Brand awareness, case study distribution</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Partner Channel (School Suppliers)</strong></td>
+                            <td>Low</td>
+                            <td>Rs 1.5-4K</td>
+                            <td>5-9%</td>
+                            <td>Textbook/ERP distributors reselling</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Section 6: 12-Month Roadmap -->
+            <div class="section">
+                <h2 class="section-title">6. 12-Month Roadmap</h2>
+
+                <div class="roadmap">
+                    <div class="phase">
+                        <div class="phase-title">Phase 1 (Months 1-3): Foundation</div>
+                        <div class="phase-items">
+                            <div class="phase-item">
+                                <div class="item-label">Product</div>
+                                NEP audit, Tier 1 Essentials (4 training modules)
+                            </div>
+                            <div class="phase-item">
+                                <div class="item-label">Market</div>
+                                Field sales Jaipur + Nagpur, WhatsApp 300 schools, 1 Sahodaya event
+                            </div>
+                            <div class="phase-item">
+                                <div class="item-label">Target</div>
+                                25 schools, INR 15-25L ARR, 2 cities
+                            </div>
+                            <div class="phase-item">
+                                <div class="item-label">Hires</div>
+                                2 field reps, 1 curriculum lead, 1 inside sales
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase">
+                        <div class="phase-title">Phase 2 (Months 4-6): Proof</div>
+                        <div class="phase-items">
+                            <div class="phase-item">
+                                <div class="item-label">Product</div>
+                                Tier 2 Growth (bilingual content, parent app, analytics)
+                            </div>
+                            <div class="phase-item">
+                                <div class="item-label">Market</div>
+                                Expand to 5 cities, 1 national expo, publish Teacher NPS, Google Ads
+                            </div>
+                            <div class="phase-item">
+                                <div class="item-label">Target</div>
+                                100 schools, 40+ on Tier 2, INR 60-90L ARR
+                            </div>
+                            <div class="phase-item">
+                                <div class="item-label">Hires</div>
+                                1 regional sales manager, 1 content specialist, 1 success manager
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase">
+                        <div class="phase-title">Phase 3 (Months 7-9): Scale</div>
+                        <div class="phase-items">
+                            <div class="phase-item">
+                                <div class="item-label">Product</div>
+                                Tier 3 Complete (LMS, assessment, competency), 2nd language
+                            </div>
+                            <div class="phase-item">
+                                <div class="item-label">Market</div>
+                                Referral program, 2 Sahodaya presentations/month, LinkedIn + YouTube
+                            </div>
+                            <div class="phase-item">
+                                <div class="item-label">Target</div>
+                                250 schools, 80+ Tier 2-3, INR 1.5-2.5Cr ARR
+                            </div>
+                            <div class="phase-item">
+                                <div class="item-label">Hires</div>
+                                1 partnerships head, 2 field reps, 1 product manager
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="phase">
+                        <div class="phase-title">Phase 4 (Months 10-12): Consolidate</div>
+                        <div class="phase-items">
+                            <div class="phase-item">
+                                <div class="item-label">Product</div>
+                                Tier 3 stable, Enterprise Tier 4 pilot, school health scoring
+                            </div>
+                            <div class="phase-item">
+                                <div class="item-label">Market</div>
+                                Year 2 renewal push (80%+ target), announce 15+ cities
+                            </div>
+                            <div class="phase-item">
+                                <div class="item-label">Target</div>
+                                400+ schools, INR 3-4Cr ARR, 12-15 cities, 80%+ renewal
+                            </div>
+                            <div class="phase-item">
+                                <div class="item-label">Hires</div>
+                                VP Sales, 1 enterprise account manager, 1 marketing manager
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">Key Expansion Metrics</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Metric</th>
+                            <th>Month 3</th>
+                            <th>Month 6</th>
+                            <th>Month 9</th>
+                            <th>Month 12</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Schools Acquired</strong></td>
+                            <td>25</td>
+                            <td>100</td>
+                            <td>250</td>
+                            <td>400+</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Cities Active</strong></td>
+                            <td>2</td>
+                            <td>5</td>
+                            <td>8</td>
+                            <td>12-15</td>
+                        </tr>
+                        <tr>
+                            <td><strong>ARR (INR)</strong></td>
+                            <td>15-25L</td>
+                            <td>60-90L</td>
+                            <td>1.5-2.5Cr</td>
+                            <td>3-4Cr</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Avg Deal Size</strong></td>
+                            <td>Rs 70K</td>
+                            <td>Rs 75K</td>
+                            <td>Rs 80K</td>
+                            <td>Rs 100K+</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Renewal Rate</strong></td>
+                            <td>N/A</td>
+                            <td>60-70%</td>
+                            <td>75%</td>
+                            <td>80%+</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Team Size</strong></td>
+                            <td>5</td>
+                            <td>10</td>
+                            <td>15</td>
+                            <td>22</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Section 7: Risk Analysis -->
+            <div class="section">
+                <h2 class="section-title">7. Risk Mitigation Strategy</h2>
+
+                <div class="risk-box">
+                    <div class="risk-title">Risk 1: Trust Barrier Post-BYJU's</div>
+                    <div class="risk-desc">
+                        <strong>Likelihood:</strong> High | <strong>Impact:</strong> High
+                    </div>
+                    <div class="risk-desc">
+                        BYJU's collapse (2024) shattered trust in EdTech platforms. Schools burned by locked-in contracts with zero recourse. Many principals now say "no new EdTech."
+                    </div>
+                    <div class="risk-mitigation">
+                        <strong>Mitigation:</strong> (1) Free NEP audit with zero commitment (removes risk). (2) Publish lighthouse school case studies with named outcomes. (3) Pursue Sahodaya association endorsements. (4) Publish SLA and support contact transparently. (5) Offer 90-day money-back guarantee on pilot.
+                    </div>
+                </div>
+
+                <div class="risk-box">
+                    <div class="risk-title">Risk 2: Teacher Training Quality at Scale</div>
+                    <div class="risk-desc">
+                        <strong>Likelihood:</strong> High | <strong>Impact:</strong> High
+                    </div>
+                    <div class="risk-desc">
+                        Product quality depends on teacher adoption. Training must be in-person, in regional language, and responsive to local context. At scale, consistency breaks.
+                    </div>
+                    <div class="risk-mitigation">
+                        <strong>Mitigation:</strong> (1) Build certified city trainer network (1 trainer per city, hired Month 2-3). (2) Supplementary video modules in Hindi/regional languages. (3) Publish Teacher NPS quarterly—if it drops below 7.0, freeze expansion until fixed. (4) Create feedback loop: teacher complaints → immediate curriculum adjustment.
+                    </div>
+                </div>
+
+                <div class="risk-box">
+                    <div class="risk-title">Risk 3: Competitive Response from Funded Incumbents</div>
+                    <div class="risk-desc">
+                        <strong>Likelihood:</strong> Medium | <strong>Impact:</strong> High
+                    </div>
+                    <div class="risk-desc">
+                        LEAD (Unicorn), XSEED (USD 20M), Next Education (M&A interest) have capital to respond quickly. Modular pricing and NEP positioning are not hard to copy.
+                    </div>
+                    <div class="risk-mitigation">
+                        <strong>Mitigation:</strong> (1) Move fast Months 1-6—first-mover relationships have high switching cost. (2) Modular model is structural moat: requires unit economics redesign from ground up. (3) Lock in lighthouse schools with multi-year discounts. (4) Build strong Sahodaya association relationships—hard for outsiders to penetrate.
+                    </div>
+                </div>
+
+                <div class="risk-box">
+                    <div class="risk-title">Risk 4: NEP Urgency Weakens if State Adoption Slows</div>
+                    <div class="risk-desc">
+                        <strong>Likelihood:</strong> Medium | <strong>Impact:</strong> Medium
+                    </div>
+                    <div class="risk-desc">
+                        NEP 2020 is policy mandate, but state education boards control implementation. If adoption stalls, urgency evaporates and demand shifts back to full-stack vendors.
+                    </div>
+                    <div class="risk-mitigation">
+                        <strong>Mitigation:</strong> (1) Build standalone quality outcomes (not just NEP compliance). Track state policy monthly. (2) If NEP urgency weakens, pivot messaging to "Better Enrolment & Outcomes" (school owner pain). (3) Diversify into government school CSR—Tata ClassEdge already has traction here.
+                    </div>
+                </div>
+
+                <div class="risk-box">
+                    <div class="risk-title">Risk 5: Cash Burn on Field Sales Before Scale</div>
+                    <div class="risk-desc">
+                        <strong>Likelihood:</strong> Medium | <strong>Impact:</strong> High
+                    </div>
+                    <div class="risk-desc">
+                        Field sales in Tier-2 cities is expensive (travel, local hiring). If conversion is <6%, burn rate becomes unsustainable before hitting 100 schools.
+                    </div>
+                    <div class="risk-mitigation">
+                        <strong>Mitigation:</strong> (1) Go/no-go gate at Month 3: if <6% field conversion, double down on inside sales + Sahodaya. (2) Track CAC per channel weekly. (3) If field CAC exceeds Rs 15K, pause and optimize. (4) Secure 6-12 months runway before Month 1 launch.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Section 8: Action Items & Next Steps -->
+            <div class="section">
+                <h2 class="section-title">8. Action Items & Next Steps</h2>
+
+                <h3 class="subsection-title">Top 3 Immediate Actions</h3>
+
+                <div class="action-box">
+                    <span class="action-number">1</span>
+                    <span class="action-title">Week 1-2: Discovery Call Sprint</span>
+                    <div class="action-desc">
+                        Run 20-school discovery call sprint across Jaipur, Nagpur, Coimbatore, Bhopal. Ask: (1) Biggest headache with current EdTech provider? (2) What EdTech regretted? (3) What would make you try new provider? (4) Budget ceiling for new services? Document exact feedback. This validates or refutes market gaps identified above.
+                    </div>
+                </div>
+
+                <div class="action-box">
+                    <span class="action-number">2</span>
+                    <span class="action-title">Week 2-4: NEP Readiness Audit</span>
+                    <div class="action-desc">
+                        Build NEP Readiness Audit (15 questions, Typeform, auto-gap report). Lead magnet + needs assessment. Schools run it free, get instant gap report. Collect school details for follow-up. Expect 300-500 completes in first month—instant insight into market demand.
+                    </div>
+                </div>
+
+                <div class="action-box">
+                    <span class="action-number">3</span>
+                    <span class="action-title">Week 2-5: Field Sales Hiring</span>
+                    <div class="action-desc">
+                        Hire 2 city-based field sales reps (Jaipur + Nagpur). Prior school sales experience required (textbook, ERP, transport). Compensation: Base + commission on first 10 schools. Start them on Week 2-5 so they're ready for Month 1 outreach.
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">Validation Activities (Week 3-8)</h3>
+
+                <div class="action-box">
+                    <span class="action-number">4</span>
+                    <span class="action-title">Sahodaya Association Outreach</span>
+                    <div class="action-desc">
+                        Approach 3 CBSE Sahodaya chapters (Kolkata, Bhopal, Karnal) for presentation slots at next monthly/quarterly meeting. One 20-min talk on "NEP 2020 Compliance" = 3-4 weeks cold outreach. High conversion from association endorsement (10-18%).
+                    </div>
+                </div>
+
+                <div class="action-box">
+                    <span class="action-number">5</span>
+                    <span class="action-title">Lighthouse School Program</span>
+                    <div class="action-desc">
+                        Enroll 3-5 lighthouse schools. Offer Tier 2 Growth free Year 1 in exchange for: (1) Monthly feedback calls, (2) Mid-year survey, (3) Public sharing (quotes, case study, video). These become your proof points for Months 1-6 marketing. Aim for 1 case study per month.
+                    </div>
+                </div>
+
+                <div class="action-box">
+                    <span class="action-number">6</span>
+                    <span class="action-title">Review Platform Registration</span>
+                    <div class="action-desc">
+                        Register as software company (not school) on Google Business, Software Suggest, Techjockey, Capterra, EdTech Impact. First-mover advantage on review platforms—no competitor has >5 reviews. Collect testimonials from Month 2 lighthouse schools.
+                    </div>
+                </div>
+
+                <h3 class="subsection-title">Measurement Checkpoints</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Checkpoint</th>
+                            <th>Timeline</th>
+                            <th>Success Metric</th>
+                            <th>Go/No-Go Decision</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Market Validation</strong></td>
+                            <td>Week 2</td>
+                            <td>14/20 schools confirm pain point (budget or lock-in)</td>
+                            <td>GO → Proceed to hiring. NO-GO → Revisit positioning.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>NEP Audit Uptake</strong></td>
+                            <td>Week 4</td>
+                            <td>50+ completions in first week</td>
+                            <td>GO → Launch sales outreach. NO-GO → Revise messaging.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Field Sales Conversion</strong></td>
+                            <td>Month 3</td>
+                            <td>6%+ field conversion (1-2 schools signed)</td>
+                            <td>GO → Scale field. NO-GO → Pivot to inside sales + Sahodaya.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Lighthouse School Outcomes</strong></td>
+                            <td>Month 4</td>
+                            <td>2+ schools report measurable outcome (test score, enrolment, teacher feedback)</td>
+                            <td>GO → Publish case studies. NO-GO → Fix product.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Month 3 Target</strong></td>
+                            <td>Month 3 EOT</td>
+                            <td>25 schools, INR 15-25L ARR</td>
+                            <td>GO → Expand to 5 cities. NO-GO → Extend Phase 1.</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <h3 class="subsection-title">Key Success Signals (Watch These)</h3>
+                <div class="card">
+                    <strong>Signal 1 — NPS Momentum:</strong> If lighthouse schools report Teacher NPS >7 within 60 days, product-market fit is likely real. If NPS <6, pause expansion.
+                </div>
+                <div class="card">
+                    <strong>Signal 2 — Referral Requests:</strong> If schools in Phase 1 volunteer to refer peers without incentive, viral growth is possible. Track % of organic referrals.
+                </div>
+                <div class="card">
+                    <strong>Signal 3 — Renewal Pushback:</strong> If Year 1 schools push back on renewal (not renewing), product gap exists. Address before scaling to Phase 2.
+                </div>
+                <div class="card">
+                    <strong>Signal 4 — Sahodaya Endorsement:</strong> If Sahodaya chapter recommends you to member schools, conversion jumps to 10-18%. Track association ROI monthly.
+                </div>
+                <div class="card">
+                    <strong>Signal 5 — Competitive Response:</strong> If incumbents launch modular pricing or NEP positioning by Month 6, you're on the right track. Use speed as moat.
+                </div>
+            </div>
+
+            <!-- Section 9: Key Takeaways -->
+            <div class="section">
+                <h2 class="section-title">9. Key Takeaways</h2>
+
+                <div class="card">
+                    <strong>1. Massive TAM, Tiny Penetration:</strong> 1.5M schools, 260M students. Largest player has <1% penetration. This is a decade-long growth runway if you pick the right segment.
+                </div>
+
+                <div class="card">
+                    <strong>2. NEP 2020 is a Structural Demand Catalyst:</strong> Policy-driven urgency. Schools that ignored EdTech before are now actively seeking partners. This window is real but time-limited (2-3 year peak).
+                </div>
+
+                <div class="card">
+                    <strong>3. The Gap is Tier-2/3 Affordability:</strong> 150K-200K schools at INR 500-2,500/student/year. Completely unserved. LEAD targets premium segment. XSEED is too expensive. Next Education is too complex. Opportunity is wide open.
+                </div>
+
+                <div class="card">
+                    <strong>4. Modular Beats Full-Stack:</strong> Post-BYJU's, schools are terrified of lock-in. "Start small, add more" removes adoption barrier completely. Incumbents' unit economics don't allow modular—structural moat.
+                </div>
+
+                <div class="card">
+                    <strong>5. Reputation is Up for Grabs:</strong> No competitor has >5 reviews on major platforms. First 10 reviews puts you ahead of all five incumbents. 90-day window for first-mover advantage on review platforms.
+                </div>
+
+                <div class="card">
+                    <strong>6. Post-Sale Support is Universal Weak Point:</strong> LEAD unavailable after 6pm. Next Education support dropout. Tata ClassEdge lock-in issues. Published SLA + named support contact = genuine differentiator.
+                </div>
+
+                <div class="card">
+                    <strong>7. Speed is the Moat:</strong> Incumbents are well-capitalized but slow to respond (18-24 month cycles for bilingual content). You can move in 60-90 days. Lock in lighthouse schools and Sahodaya relationships before they respond.
+                </div>
+
+                <div class="card">
+                    <strong>8. Go Modular, Go Regional, Go Transparent:</strong> These three pillars are orthogonal to incumbent strategies. Build a moat, not just a product.
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p><strong>India K-12 School Services Market Entry Report</strong> | November 30, 2026</p>
+            <p>Research compiled from competitive intelligence, market interviews, and public filings (May 2026 research period).</p>
+            <p>This is a trial report. Some data gaps expected. Focus on clarity and actionability for strategic decision-making.</p>
+        </div>
+    </div>
+</body>
+</html>
