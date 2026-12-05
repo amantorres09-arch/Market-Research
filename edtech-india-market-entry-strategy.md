@@ -89,25 +89,56 @@
 
 **Proof point:** Win 1 state pilot (100+ schools) by Month 9; publicize government endorsement
 
-## GTM Channel Priority
+## GTM Channel Priority (Updated December 2026)
 
-1. **Field Sales — Tier-2 Clusters** (High effort, CAC 8–15K, 8–12% conv.)
-2. **Inside Sales — WhatsApp** (Medium effort, CAC 4–8K, 4–7% conv.)
-3. **CBSE Sahodaya Associations** (Medium effort, CAC 2–5K, 10–18% conv.)
-4. **Digital Ads + LinkedIn** (Medium effort, CAC 3–7K, 2–4% conv.)
-5. **Partner Channel (School Suppliers)** (Low effort, CAC 1.5–4K, 5–9% conv.)
+**Channel 1: School Chains (Direct Sales)** — HIGHEST PRIORITY
+- Mechanism: 5-15 regional chains (20-100 schools each) in tier-2/3 cities
+- CAC: ₹300K per chain = 10-15 schools at once
+- Sales cycle: 3-6 months
+- Decision: Principal + Proprietor
+- Target: Maharashtra, Tamil Nadu, Karnataka, Telangana
+- Competitive advantage: Price undercut 50-70% vs. LEAD
 
-## Pricing Tiers
+**Channel 2: State Government RFPs** — HIGHEST UPSIDE
+- Mechanism: Win contracts for 100-500 schools per state
+- Deal size: ₹2-10 Cr per state (1-3 year contracts)
+- Sales cycle: 12-18 months (start Month 4)
+- Partner: State education boards, SCERT directors
+- Competitive advantage: LEAD just entering; no entrenched competitor yet
+- Entry: Pilot in Telangana, Rajasthan (high EdTech adoption states)
 
-| Tier | Name | Price | Includes | Target |
-|---|---|---|---|---|
-| 0 | Starter | Free | NEP audit + intro workshop | Lead magnet |
-| 1 | Essentials | Rs 599–799 | Teacher training (4x/yr) + NEP guide + support | 100–250 students |
-| 2 | Growth | Rs 999–1,299 | Essentials + bilingual content + parent app + analytics | 200–500 students |
-| 3 | Complete | Rs 1,599–1,999 | Growth + LMS + smart class + assessments + success mgr | 400–800 students |
-| 4 | Enterprise | Rs 2,000–3,500+ | White-label + custom curriculum + multi-board | Large/chain schools |
+**Channel 3: School Associations** — FAST SCALING
+- Target: MAEF (Maharashtra), KSSTA (Karnataka), All India Association of Educators
+- Deal: 15% revenue-share; associations market to members
+- Coverage: 500+ school leads from 2-3 associations by Month 6
+- Effort: Medium (1-2 partnerships close quickly)
 
-**Positioning:** 30–55% below LEAD/XSEED for comparable coverage.
+**Channel 4: Education Consultants + Local Agents** — QUICK WINS
+- Recruit: 20-40 independent consultants in tier-2/3 cities
+- Commission: 15-25% of ACV
+- CAC: ₹500-800 per school (lowest cost)
+- Timeline: 50-100 deals from agent network by Month 3
+
+**Channel 5: Textbook Publisher Partnerships** — ORGANIC DISCOVERY
+- Partners: Dhanpat Rai, MTG, Oswaal, Evershine (regional publishers)
+- Model: Embed EdTech links in textbooks; publisher distributes
+- Revenue-share: 40% publisher, 60% us
+- Advantage: Organic discovery through textbook adoption
+
+## Pricing Tiers (Updated for Budget Segment)
+
+| Tier | Name | Annual Price/School | Per-Student | Includes | Target Schools |
+|---|---|---|---|---|---|
+| 0 | Free Pilot | ₹0 | — | Needs assessment + 2-week trial | Proof-of-concept |
+| 1 | Essentials | ₹2,000-3,000 | ₹200-300 | Teacher training (4x/yr) + basic LMS + support | 100-250 students |
+| 2 | Growth | ₹3,500-5,000 | ₹350-500 | Essentials + regional language content + parent app + analytics | 200-500 students |
+| 3 | Complete | ₹6,000-8,000 | ₹600-800 | Growth + assessments + competency tracking + success manager | 400-800 students |
+| 4 | Enterprise | ₹10,000-20,000+ | ₹1,000+ | Custom curriculum + white-label + multi-board support | Large chains/government |
+
+**Competitive positioning:**
+- Tier 1 Essentials (₹2-3K) = 70-80% cheaper than LEAD minimum
+- Tier 2 Growth (₹3.5-5K) = 75% cheaper than estimated LEAD/Extramarks pricing
+- Budget school sweet spot: Tier 1-2 (200-500 student schools = ₹2-5K annual spend)
 
 ## 12-Month Roadmap
 
