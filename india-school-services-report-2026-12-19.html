@@ -1,0 +1,1756 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India K-12 EdTech Market Report 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #2563eb;
+            --primary-light: #3b82f6;
+            --primary-dark: #1e40af;
+            --secondary: #7c3aed;
+            --success: #10b981;
+            --warning: #f59e0b;
+            --danger: #ef4444;
+            --neutral-50: #f9fafb;
+            --neutral-100: #f3f4f6;
+            --neutral-200: #e5e7eb;
+            --neutral-300: #d1d5db;
+            --neutral-600: #4b5563;
+            --neutral-700: #374151;
+            --neutral-800: #1f2937;
+            --neutral-900: #111827;
+
+            --text-primary: #111827;
+            --text-secondary: #4b5563;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f9fafb;
+            --bg-tertiary: #f3f4f6;
+            --border-color: #e5e7eb;
+            --shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+            --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root:not([data-theme="light"]),
+            :root[data-theme="dark"] {
+                --text-primary: #f9fafb;
+                --text-secondary: #d1d5db;
+                --bg-primary: #111827;
+                --bg-secondary: #1f2937;
+                --bg-tertiary: #374151;
+                --border-color: #4b5563;
+                --shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+                --shadow-lg: 0 10px 25px rgba(0, 0, 0, 0.3);
+            }
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+            color: var(--text-primary);
+            background-color: var(--bg-secondary);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 40px 16px;
+            margin-bottom: 40px;
+            box-shadow: var(--shadow-lg);
+            border-radius: 8px;
+        }
+
+        header h1 {
+            font-size: 2.5em;
+            margin-bottom: 8px;
+            font-weight: 700;
+        }
+
+        header p {
+            font-size: 1.1em;
+            opacity: 0.95;
+            margin-bottom: 20px;
+        }
+
+        .header-meta {
+            display: flex;
+            gap: 24px;
+            flex-wrap: wrap;
+            font-size: 0.95em;
+            opacity: 0.9;
+        }
+
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .nav-tabs {
+            display: flex;
+            gap: 8px;
+            margin-bottom: 32px;
+            border-bottom: 2px solid var(--border-color);
+            overflow-x: auto;
+            padding-bottom: 0;
+        }
+
+        .nav-tab {
+            padding: 12px 24px;
+            border: none;
+            background: transparent;
+            cursor: pointer;
+            font-size: 1em;
+            font-weight: 500;
+            color: var(--text-secondary);
+            border-bottom: 3px solid transparent;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .nav-tab:hover {
+            color: var(--text-primary);
+        }
+
+        .nav-tab.active {
+            color: var(--primary);
+            border-bottom-color: var(--primary);
+        }
+
+        .tab-content {
+            display: none;
+        }
+
+        .tab-content.active {
+            display: block;
+            animation: fadeIn 0.3s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .metric-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 32px;
+        }
+
+        .metric-card {
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 24px;
+            box-shadow: var(--shadow);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .metric-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .metric-label {
+            font-size: 0.85em;
+            color: var(--text-secondary);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            margin-bottom: 8px;
+        }
+
+        .metric-value {
+            font-size: 2em;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .metric-subtext {
+            font-size: 0.9em;
+            color: var(--text-secondary);
+        }
+
+        .section-title {
+            font-size: 1.8em;
+            font-weight: 700;
+            margin-bottom: 24px;
+            color: var(--text-primary);
+            padding-bottom: 12px;
+            border-bottom: 2px solid var(--primary);
+        }
+
+        .content-block {
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 24px;
+            margin-bottom: 24px;
+            box-shadow: var(--shadow);
+        }
+
+        .block-title {
+            font-size: 1.3em;
+            font-weight: 600;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+        }
+
+        .block-subtitle {
+            font-size: 0.95em;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+        }
+
+        .table-wrapper {
+            overflow-x: auto;
+            margin-bottom: 16px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 0.95em;
+        }
+
+        thead {
+            background-color: var(--bg-tertiary);
+        }
+
+        th {
+            padding: 12px;
+            text-align: left;
+            font-weight: 600;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        td {
+            padding: 12px;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        tbody tr:hover {
+            background-color: var(--bg-tertiary);
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85em;
+            font-weight: 600;
+        }
+
+        .badge-success {
+            background-color: rgba(16, 185, 129, 0.1);
+            color: var(--success);
+        }
+
+        .badge-warning {
+            background-color: rgba(245, 158, 11, 0.1);
+            color: var(--warning);
+        }
+
+        .badge-danger {
+            background-color: rgba(239, 68, 68, 0.1);
+            color: var(--danger);
+        }
+
+        .badge-primary {
+            background-color: rgba(37, 99, 235, 0.1);
+            color: var(--primary);
+        }
+
+        .row {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .column {
+            flex: 1;
+        }
+
+        .list-item {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 16px;
+            padding: 12px;
+            background-color: var(--bg-tertiary);
+            border-radius: 6px;
+        }
+
+        .list-icon {
+            flex-shrink: 0;
+            width: 32px;
+            height: 32px;
+            background-color: var(--primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+        }
+
+        .list-content h4 {
+            font-weight: 600;
+            margin-bottom: 4px;
+            color: var(--text-primary);
+        }
+
+        .list-content p {
+            font-size: 0.9em;
+            color: var(--text-secondary);
+        }
+
+        .risk-row {
+            border-left: 4px solid var(--warning);
+            padding-left: 16px;
+            margin-bottom: 20px;
+        }
+
+        .risk-row.high {
+            border-left-color: var(--danger);
+        }
+
+        .risk-row.medium {
+            border-left-color: var(--warning);
+        }
+
+        .risk-row.low {
+            border-left-color: var(--success);
+        }
+
+        .risk-title {
+            font-weight: 600;
+            margin-bottom: 8px;
+            color: var(--text-primary);
+        }
+
+        .risk-mitigation {
+            font-size: 0.9em;
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+
+        .gap-highlight {
+            background-color: rgba(37, 99, 235, 0.08);
+            padding: 12px;
+            border-left: 4px solid var(--primary);
+            margin-bottom: 12px;
+            border-radius: 4px;
+        }
+
+        .competitor-card {
+            background: var(--bg-primary);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 20px;
+            margin-bottom: 16px;
+        }
+
+        .competitor-name {
+            font-size: 1.1em;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--primary);
+        }
+
+        .strength {
+            padding: 8px 12px;
+            margin-bottom: 8px;
+            background-color: rgba(16, 185, 129, 0.1);
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+
+        .weakness {
+            padding: 8px 12px;
+            margin-bottom: 8px;
+            background-color: rgba(239, 68, 68, 0.1);
+            border-radius: 4px;
+            font-size: 0.9em;
+        }
+
+        .roadmap-phase {
+            margin-bottom: 24px;
+            padding: 16px;
+            background-color: var(--bg-tertiary);
+            border-radius: 8px;
+            border-left: 4px solid var(--primary);
+        }
+
+        .phase-title {
+            font-weight: 700;
+            font-size: 1.1em;
+            margin-bottom: 8px;
+            color: var(--primary);
+        }
+
+        .phase-goal {
+            font-size: 0.9em;
+            color: var(--text-secondary);
+            margin-bottom: 12px;
+        }
+
+        .phase-metrics {
+            font-size: 0.85em;
+            color: var(--text-secondary);
+            line-height: 1.8;
+        }
+
+        .metric-item {
+            margin-bottom: 6px;
+        }
+
+        footer {
+            background-color: var(--bg-tertiary);
+            border-top: 1px solid var(--border-color);
+            padding: 32px 16px;
+            margin-top: 64px;
+            text-align: center;
+            font-size: 0.9em;
+            color: var(--text-secondary);
+        }
+
+        .footer-title {
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--text-primary);
+        }
+
+        .footer-links {
+            display: flex;
+            gap: 16px;
+            justify-content: center;
+            flex-wrap: wrap;
+            margin-bottom: 16px;
+        }
+
+        .footer-links a {
+            color: var(--primary);
+            text-decoration: none;
+            transition: opacity 0.3s;
+        }
+
+        .footer-links a:hover {
+            opacity: 0.7;
+        }
+
+        .theme-toggle {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            background: var(--primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            width: 56px;
+            height: 56px;
+            cursor: pointer;
+            font-size: 1.5em;
+            box-shadow: var(--shadow-lg);
+            transition: transform 0.3s;
+            z-index: 1000;
+        }
+
+        .theme-toggle:hover {
+            transform: scale(1.1);
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8em;
+            }
+
+            .nav-tabs {
+                gap: 4px;
+            }
+
+            .nav-tab {
+                padding: 10px 16px;
+                font-size: 0.9em;
+            }
+
+            .metric-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .row {
+                grid-template-columns: 1fr;
+            }
+
+            .table-wrapper {
+                font-size: 0.85em;
+            }
+
+            th, td {
+                padding: 8px;
+            }
+
+            .section-title {
+                font-size: 1.3em;
+            }
+
+            .metric-value {
+                font-size: 1.5em;
+            }
+        }
+
+        .highlight-box {
+            background: linear-gradient(135deg, rgba(37, 99, 235, 0.08) 0%, rgba(124, 58, 237, 0.08) 100%);
+            border-left: 4px solid var(--primary);
+            padding: 16px;
+            border-radius: 6px;
+            margin-bottom: 16px;
+        }
+
+        .highlight-title {
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .highlight-text {
+            font-size: 0.95em;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>India K-12 EdTech School Services Market Report</h1>
+            <p>Comprehensive Market Analysis & Strategic Entry Roadmap for Tier-2/Tier-3 India</p>
+            <div class="header-meta">
+                <div class="meta-item">📅 Generated: December 19, 2026</div>
+                <div class="meta-item">📊 Research Scope: K-12 Curriculum, Training & EdTech Platforms</div>
+                <div class="meta-item">🎯 Focus: Private Unaided Schools (Tier-2/Tier-3)</div>
+            </div>
+        </div>
+    </header>
+
+    <div class="container">
+        <!-- Navigation Tabs -->
+        <div class="nav-tabs">
+            <button class="nav-tab active" onclick="switchTab('executive')">Executive Summary</button>
+            <button class="nav-tab" onclick="switchTab('competitive')">Competitive Landscape</button>
+            <button class="nav-tab" onclick="switchTab('gaps')">Market Gaps & Opportunities</button>
+            <button class="nav-tab" onclick="switchTab('gtm')">Go-to-Market Strategy</button>
+            <button class="nav-tab" onclick="switchTab('risks')">Risk Assessment</button>
+        </div>
+
+        <!-- EXECUTIVE SUMMARY TAB -->
+        <div id="executive" class="tab-content active">
+            <h2 class="section-title">Executive Summary</h2>
+
+            <!-- Key Metrics -->
+            <div class="metric-grid">
+                <div class="metric-card">
+                    <div class="metric-label">Market Size (K-12 India)</div>
+                    <div class="metric-value">USD 4.74B</div>
+                    <div class="metric-subtext">2026 baseline, growing at 18.62% CAGR</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-label">Projected Market (2032)</div>
+                    <div class="metric-value">USD 13.22B</div>
+                    <div class="metric-subtext">Mordor Intelligence estimate</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-label">Underserved Schools</div>
+                    <div class="metric-value">150-200K</div>
+                    <div class="metric-subtext">Tier-2/Tier-3 private unaided schools</div>
+                </div>
+                <div class="metric-card">
+                    <div class="metric-label">Annual TAM</div>
+                    <div class="metric-value">INR 300-400 Cr</div>
+                    <div class="metric-subtext">Market gap worth capturing</div>
+                </div>
+            </div>
+
+            <!-- Market Overview -->
+            <div class="content-block">
+                <h3 class="block-title">Market Opportunity Overview</h3>
+                <div class="highlight-box">
+                    <div class="highlight-title">Strategic Finding: Perfect Market Entry Window</div>
+                    <div class="highlight-text">India's K-12 EdTech market is consolidating around profitability and AI-driven personalization. While tier-1 cities and elite school chains are saturated by established players (BYJU'S in distress, Vedantu struggling with live-tutoring economics), the 150,000-200,000 small independent schools in tier-2/tier-3 cities remain critically underserved. These schools face financing constraints (70-85% of students pay <₹500/month), administrative inefficiencies, and zero integrated solutions.</div>
+                </div>
+
+                <div class="row">
+                    <div class="column">
+                        <h4 style="font-weight: 600; margin-bottom: 12px; color: var(--success);">Growth Drivers</h4>
+                        <div class="list-item">
+                            <div class="list-icon" style="background-color: var(--success);">✓</div>
+                            <div class="list-content">
+                                <h4>Connectivity Expansion</h4>
+                                <p>886M+ internet users; school connectivity rose to 63.5% (2024-25)</p>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-icon" style="background-color: var(--success);">✓</div>
+                            <div class="list-content">
+                                <h4>NEP 2020 Mandates</h4>
+                                <p>Mother-tongue instruction, skill-based learning driving adoption</p>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-icon" style="background-color: var(--success);">✓</div>
+                            <div class="list-content">
+                                <h4>Investor Momentum</h4>
+                                <p>USD 568M-608M in 2024; early-stage funding tripled to USD 303.2M</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <h4 style="font-weight: 600; margin-bottom: 12px; color: var(--danger);">Key Headwinds</h4>
+                        <div class="list-item">
+                            <div class="list-icon" style="background-color: var(--danger);">⚠</div>
+                            <div class="list-content">
+                                <h4>High GST Impact</h4>
+                                <p>18-28% GST on educational services limits affordability</p>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-icon" style="background-color: var(--danger);">⚠</div>
+                            <div class="list-content">
+                                <h4>Profitability Pressure</h4>
+                                <p>Sector consolidation expected as weaker players exit</p>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-icon" style="background-color: var(--danger);">⚠</div>
+                            <div class="list-content">
+                                <h4>Market Saturation</h4>
+                                <p>High competition in metro segment; Byju's troubles shake investor confidence</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Critical Success Factors -->
+            <div class="content-block">
+                <h3 class="block-title">Critical Success Factors for Market Entry</h3>
+                <div class="row">
+                    <div class="column">
+                        <div class="list-item">
+                            <div class="list-icon">1</div>
+                            <div class="list-content">
+                                <h4>Affordability (₹35K-75K/school/year)</h4>
+                                <p>Price point accessible to tier-2/3 school budgets; transparent, fixed pricing model</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="list-item">
+                            <div class="list-icon">2</div>
+                            <div class="list-content">
+                                <h4>Integrated Solution (Ops + Learning)</h4>
+                                <p>Unified platform combining school management + hybrid learning + assessments</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="column">
+                        <div class="list-item">
+                            <div class="list-icon">3</div>
+                            <div class="list-content">
+                                <h4>Multi-Board Curriculum</h4>
+                                <p>Support for CBSE, ICSE, 25+ state boards with easy switching</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="list-item">
+                            <div class="list-icon">4</div>
+                            <div class="list-content">
+                                <h4>Offline-First Design</h4>
+                                <p>Works in poor connectivity; cache locally; sync when online</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="column">
+                        <div class="list-item">
+                            <div class="list-icon">5</div>
+                            <div class="list-content">
+                                <h4>Teacher Adoption Focus</h4>
+                                <p>Reduce teacher workload (auto-grading, attendance); win teachers first</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="list-item">
+                            <div class="list-icon">6</div>
+                            <div class="list-content">
+                                <h4>Localized Support & Languages</h4>
+                                <p>Regional language interfaces (Hindi, Marathi, Tamil); on-ground teams</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Market Entry Window -->
+            <div class="content-block">
+                <h3 class="block-title">Why Now? Market Entry Opportunity Window</h3>
+                <div class="gap-highlight">
+                    <strong>Optimal timing (December 2026):</strong> BYJU'S trust deficit still fresh with schools actively seeking alternatives. Government schools starting NEP 2020 pilots (tailwind for private school adoption). Consultant networks actively sourcing solutions. Market consolidation clearing way for focused regional players.
+                </div>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Factor</th>
+                                <th>Current State</th>
+                                <th>Opportunity</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>BYJU'S Position</strong></td>
+                                <td>Financial distress, overexpansion</td>
+                                <td>"BYJU'S refugee" positioning highly relevant</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Market Leadership</strong></td>
+                                <td>LEAD consolidating; others weakening</td>
+                                <td>Gap for regional, affordable players to emerge</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Teacher Sentiment</strong></td>
+                                <td>High skepticism post-BYJU'S collapse</td>
+                                <td>Transparent roadmap + stability messaging resonates</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Funding Climate</strong></td>
+                                <td>Rebounding (5x surge in H1 2025)</td>
+                                <td>Renewed investor interest in profitable, niche models</td>
+                            </tr>
+                            <tr>
+                                <td><strong>NEP 2020 Adoption</strong></td>
+                                <td>Schools scrambling for compliance</td>
+                                <td>Multi-board, bilingual support becomes must-have</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+
+        <!-- COMPETITIVE LANDSCAPE TAB -->
+        <div id="competitive" class="tab-content">
+            <h2 class="section-title">Competitive Landscape</h2>
+
+            <!-- Tier 1 Players -->
+            <div class="content-block">
+                <h3 class="block-title">Tier 1: Market Leaders (USD 1B+ Valuations)</h3>
+
+                <div class="competitor-card">
+                    <div class="competitor-name">LEAD School</div>
+                    <div class="strength">✓ Largest by school count (8,000+ schools, 350K teachers, 35M students)</div>
+                    <div class="strength">✓ Acquired Pearson India's K-12 business (2023); now has premium positioning</div>
+                    <div class="strength">✓ Strong outcomes narrative (80% growth in 90%+ scorers CBSE Class 10)</div>
+                    <div class="strength">✓ Full-stack ERP + Learning platform + Teacher training</div>
+                    <div class="weakness">✗ Premium pricing (₹2-3L/school + ₹200-400/student); excludes tier-2/3 budget segment</div>
+                    <div class="weakness">✗ No independent third-party validation of exam results</div>
+                    <div class="weakness">✗ Integration complexity from Pearson acquisition creates internal challenges</div>
+                </div>
+
+                <div class="competitor-card">
+                    <div class="competitor-name">PhysicsWallah (Allen Infinity Learn)</div>
+                    <div class="strength">✓ Strong brand in test prep (JEE/NEET) with freemium model</div>
+                    <div class="strength">✓ USD 2.8B valuation (Sep 2024); preparing for IPO (2026+)</div>
+                    <div class="strength">✓ Low-cost positioning appeals to price-sensitive students</div>
+                    <div class="weakness">✗ Exam-prep focused; not a full school curriculum solution</div>
+                    <div class="weakness">✗ Not designed for school operations (management + learning integrated)</div>
+                    <div class="weakness">✗ B2C/B2B2C model; schools see as supplementary, not core</div>
+                </div>
+
+                <div class="competitor-card">
+                    <div class="competitor-name">Unacademy</div>
+                    <div class="strength">✓ Live classes + test prep; established brand recognition</div>
+                    <div class="strength">✓ Expanding offline learning centers (30% growth 2024-25)</div>
+                    <div class="weakness">✗ Recently acquired by upGrad (March 2026); K-12 de-prioritized vs. exam prep</div>
+                    <div class="weakness">✗ Live tutoring model hard to scale; high teacher scarcity in tier-2/3</div>
+                    <div class="weakness">✗ Not a school operations/management solution</div>
+                </div>
+            </div>
+
+            <!-- Tier 2 Players -->
+            <div class="content-block">
+                <h3 class="block-title">Tier 2: Established/Growth-Stage (Series B-C, 500-2,000 schools)</h3>
+
+                <div class="competitor-card">
+                    <div class="competitor-name">Extramarks</div>
+                    <div class="strength">✓ Leading position in competitive exam prep (JEE/NEET) + school curriculum bundling</div>
+                    <div class="strength">✓ Strong consumer brand; large user base</div>
+                    <div class="weakness">✗ Reputation crisis: 2.7/5 rating on MouthShut (9,488 reviews); only 56% recommend</div>
+                    <div class="weakness">✗ Common complaints: misleading sales tactics, slow support, refund issues, app crashes</div>
+                    <div class="weakness">✗ Scaling to 10,000 schools hurt quality; reputation hasn't recovered</div>
+                </div>
+
+                <div class="competitor-card">
+                    <div class="competitor-name">Next Education</div>
+                    <div class="strength">✓ Modular platform (curriculum + LMS can be purchased independently)</div>
+                    <div class="strength">✓ NextDeeksha is CBSE-empaneled for formal teacher training accreditation</div>
+                    <div class="strength">✓ Flexible pricing; appeals to schools wanting best-of-breed approach</div>
+                    <div class="weakness">✗ Nearly invisible brand; no visible school case studies or marketing strategy</div>
+                    <div class="weakness">✗ Reputation confined to employee reviews; zero customer social proof</div>
+                    <div class="weakness">✗ Modular approach creates integration overhead for schools</div>
+                </div>
+
+                <div class="competitor-card">
+                    <div class="competitor-name">Tata ClassEdge (Tata Industries subsidiary)</div>
+                    <div class="strength">✓ Hardware-software integration (ClassEdge Platinum launched 2023)</div>
+                    <div class="strength">✓ Tata brand backing provides trust signal</div>
+                    <div class="strength">✓ Growing through strategic partnerships (Khaitan School, Samsidh Group 2025)</div>
+                    <div class="weakness">✗ No visible school case studies; brand relies on Tata reputation</div>
+                    <div class="weakness">✗ Minimal social proof online; small sample of reviews (<10)</div>
+                    <div class="weakness">✗ Premium positioning (hardware-bundled); higher upfront capex</div>
+                </div>
+
+                <div class="competitor-card">
+                    <div class="competitor-name">XSEED Education</div>
+                    <div class="strength">✓ "Complete Program" curriculum philosophy; strong teacher-centric approach</div>
+                    <div class="strength">✓ Boutique/quality positioning; differentiates on methodology, not just features</div>
+                    <div class="weakness">✗ No independent third-party reviews; relies entirely on company-published data</div>
+                    <div class="weakness">✗ Limited scalability; high teacher training requirements</div>
+                    <div class="weakness">✗ Smaller addressable market; premium positioning excludes budget segment</div>
+                </div>
+            </div>
+
+            <!-- Competitor Comparison Matrix -->
+            <div class="content-block">
+                <h3 class="block-title">Head-to-Head Competitor Comparison</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Metric</th>
+                                <th>LEAD</th>
+                                <th>Next Ed</th>
+                                <th>XSEED</th>
+                                <th>Tata ClassEdge</th>
+                                <th>Extramarks</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Market Reach</strong></td>
+                                <td><span class="badge badge-success">★★★★★</span></td>
+                                <td><span class="badge badge-primary">★★★★☆</span></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-primary">★★★★☆</span></td>
+                                <td><span class="badge badge-primary">★★★★☆</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Platform Functionality</strong></td>
+                                <td><span class="badge badge-success">★★★★★</span></td>
+                                <td><span class="badge badge-success">★★★★★</span></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-success">★★★★★</span></td>
+                                <td><span class="badge badge-primary">★★★★☆</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Value for Money</strong></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-primary">★★★★☆</span></td>
+                                <td><span class="badge badge-primary">★★★★☆</span></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-primary">★★★★☆</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Affordability (Gov/Value)</strong></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-primary">★★★★☆</span></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-primary">★★★★☆</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Offline Capability</strong></td>
+                                <td><span class="badge badge-warning">★★☆☆☆</span></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-success">★★★★★</span></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-warning">★★☆☆☆</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Bilingual Support</strong></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-primary">★★★★☆</span></td>
+                                <td><span class="badge badge-warning">★★☆☆☆</span></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Reputation/Support</strong></td>
+                                <td><span class="badge badge-primary">★★★★☆</span></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-warning">★★★☆☆</span></td>
+                                <td><span class="badge badge-danger">★★☆☆☆</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Market Trends -->
+            <div class="content-block">
+                <h3 class="block-title">Market Trends & Recent Funding Activity (2024-2026)</h3>
+
+                <div class="row">
+                    <div class="column">
+                        <h4 style="font-weight: 600; margin-bottom: 12px;">Strategic Shifts</h4>
+                        <div class="list-item">
+                            <div class="list-icon" style="background-color: var(--primary);">1</div>
+                            <div class="list-content">
+                                <h4>Away from Enrolment Growth</h4>
+                                <p>→ Toward outcomes and demonstrable learning impact</p>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-icon" style="background-color: var(--primary);">2</div>
+                            <div class="list-content">
+                                <h4>Away from Consumer Apps</h4>
+                                <p>→ Toward institutional/school partnerships (B2B2C)</p>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-icon" style="background-color: var(--primary);">3</div>
+                            <div class="list-content">
+                                <h4>Consolidation Phase</h4>
+                                <p>→ M&A activity accelerating (LEAD-Pearson 2023 model)</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <h4 style="font-weight: 600; margin-bottom: 12px;">Funding & Investment</h4>
+                        <div class="list-item">
+                            <div class="list-icon" style="background-color: var(--success);">✓</div>
+                            <div class="list-content">
+                                <h4>2024 Rebound</h4>
+                                <p>USD 568M-608M raised; early-stage tripled to USD 303.2M</p>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-icon" style="background-color: var(--success);">✓</div>
+                            <div class="list-content">
+                                <h4>H1 2025 Surge</h4>
+                                <p>Indian EdTech startups reported 5x funding surge from prior year</p>
+                            </div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-icon" style="background-color: var(--success);">✓</div>
+                            <div class="list-content">
+                                <h4>Focus Shift</h4>
+                                <p>Profitability, AI/personalization, niche verticals (pre-K, vocational, tier II/III)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- MARKET GAPS & OPPORTUNITIES TAB -->
+        <div id="gaps" class="tab-content">
+            <h2 class="section-title">Market Gaps & Opportunities</h2>
+
+            <!-- Identified Gaps -->
+            <div class="content-block">
+                <h3 class="block-title">Critical Market Gaps (Underserved & Ripe for Disruption)</h3>
+
+                <div class="gap-highlight">
+                    <strong>Gap #1: Geographic Coverage</strong><br>
+                    <strong>Severity: HIGH</strong><br>
+                    Major players concentrated in metros. Minimal presence in towns with <500K population. 150,000-200,000 tier-2/tier-3 schools remain underserved due to high CAC relative to low school budgets.
+                </div>
+
+                <div class="gap-highlight">
+                    <strong>Gap #2: Affordability & Pricing Model</strong><br>
+                    <strong>Severity: HIGH</strong><br>
+                    70-85% of private unaided school students pay <₹500/month. Schools compete for ₹2-8K/month total fees. 70% of budgets go to teacher salaries/facilities. No credible vendor profitable at ₹35K-75K/school pricing (competitors charge ₹1-3L+). Market empty for truly affordable, integrated solution.
+                </div>
+
+                <div class="gap-highlight">
+                    <strong>Gap #3: Integrated School Mgmt + Hybrid Learning</strong><br>
+                    <strong>Severity: HIGH</strong><br>
+                    School management vendors (Teachmint, Academia, SchoolWati): Admin focused, no learning module. Learning platforms (Vedantu, Unacademy): Content/tutoring, no school operations. Schools manage 3-5 platforms; heavy integration overhead. Post-COVID hybrid learning normalized but schools lack unified tools.
+                </div>
+
+                <div class="gap-highlight">
+                    <strong>Gap #4: Multi-Board Curriculum Support</strong><br>
+                    <strong>Severity: HIGH</strong><br>
+                    India runs on CBSE, ICSE, 25+ state boards with distinct exam patterns. Most EdTech platforms focus on CBSE or test prep. State board schools (70%+ of private unaided segment) have minimal support. NEP 2020 mandates mother-tongue instruction through Grade 5; only 22.9% of Grade 5 vernacular students read English.
+                </div>
+
+                <div class="gap-highlight">
+                    <strong>Gap #5: Teacher Adoption & Support</strong><br>
+                    <strong>Severity: HIGH</strong><br>
+                    Teachers in tier-2/tier-3: 40-50% digitally competent; older staff (40+) avoid tech. Competitor products require 2-4 day training; schools lack budget for trainer travel. WhatsApp adoption near-universal; most EdTech platforms ignore this channel. Post-BYJU's collapse, teacher skepticism high: "Why adopt if vendor shuts down?"
+                </div>
+
+                <div class="gap-highlight">
+                    <strong>Gap #6: Transparency & Outcomes Validation</strong><br>
+                    <strong>Severity: MEDIUM</strong><br>
+                    No competitor owns strong third-party review platforms (Extramarks only exception, negatively). Reputation rests entirely on company-published success stories. No independent audits or control-group methodology visible. Schools want transparent, audited results but none exist.
+                </div>
+            </div>
+
+            <!-- Underserved Segments -->
+            <div class="content-block">
+                <h3 class="block-title">Most Underserved Market Segments</h3>
+
+                <div class="row">
+                    <div class="column">
+                        <div style="background: rgba(16, 185, 129, 0.08); padding: 16px; border-radius: 6px; border-left: 4px solid var(--success);">
+                            <h4 style="font-weight: 600; color: var(--success); margin-bottom: 8px;">Small Private Schools (300-800 students)</h4>
+                            <p style="font-size: 0.9em; color: var(--text-secondary);">Budget: ₹75-150K/year. Mid-tier private schools (CBSE/ICSE/State boards). Zero integrated solutions under ₹100K. Teachmint/Academia too expensive; learning platforms don't address operations. TAM: ~40K schools.</p>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div style="background: rgba(245, 158, 11, 0.08); padding: 16px; border-radius: 6px; border-left: 4px solid var(--warning);">
+                            <h4 style="font-weight: 600; color: var(--warning); margin-bottom: 8px;">Government & Low-Fee Schools</h4>
+                            <p style="font-size: 0.9em; color: var(--text-secondary);">Budget: ₹20-100/student/year. Massive market (state boards, 70% of private unaided segment). Offline-first requirement critical. Only iDream + Extramarks attempting; both constrained by unit economics.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="column">
+                        <div style="background: rgba(37, 99, 235, 0.08); padding: 16px; border-radius: 6px; border-left: 4px solid var(--primary);">
+                            <h4 style="font-weight: 600; color: var(--primary); margin-bottom: 8px;">State Board Schools (Non-CBSE/ICSE)</h4>
+                            <p style="font-size: 0.9em; color: var(--text-secondary);">Budget: ₹50-150K/year. 70%+ of private unaided market focuses on state boards (Maharashtra, TN, UP, Gujarat, etc.). No affordable, multi-board platform exists. Each state has distinct exam pattern, grading, reporting.</p>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div style="background: rgba(239, 68, 68, 0.08); padding: 16px; border-radius: 6px; border-left: 4px solid var(--danger);">
+                            <h4 style="font-weight: 600; color: var(--danger); margin-bottom: 8px;">Regional Language Schools</h4>
+                            <p style="font-size: 0.9em; color: var(--text-secondary);">Budget: ₹30-100K/year. NEP 2020 mandates mother-tongue instruction. Only iDream emphasizes bilingual; most EdTech English-only. TAM: ~60K schools with strong regional language focus.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recommended Differentiation -->
+            <div class="content-block">
+                <h3 class="block-title">Recommended Differentiation Strategies</h3>
+
+                <div class="highlight-box">
+                    <div class="highlight-title">Core Positioning: "The Affordable, Integrated Platform for Independent Tier-2/Tier-3 Schools"</div>
+                    <div class="highlight-text">Tagline: "One dashboard for school ops + learning. No multi-vendor chaos. Affordably."</div>
+                </div>
+
+                <div class="row">
+                    <div class="column">
+                        <h4 style="font-weight: 600; margin-bottom: 12px; color: var(--success);">Pillar 1: Affordability via Simplicity</h4>
+                        <ul style="font-size: 0.95em; color: var(--text-secondary); line-height: 1.8;">
+                            <li>✓ Transparent, tiered pricing: ₹35K (small), ₹75K (mid), ₹125K (large)</li>
+                            <li>✓ No per-student or per-teacher charges; fixed school license</li>
+                            <li>✓ Freemium tier for schools <100 students</li>
+                            <li>✓ Removes principal's fear of cost overruns</li>
+                        </ul>
+                    </div>
+                    <div class="column">
+                        <h4 style="font-weight: 600; margin-bottom: 12px; color: var(--success);">Pillar 2: Integrated Ops + Learning</h4>
+                        <ul style="font-size: 0.95em; color: var(--text-secondary); line-height: 1.8;">
+                            <li>✓ One app: attendance, grades, assessments, content, parent communication</li>
+                            <li>✓ No tool sprawl; teacher login once per day</li>
+                            <li>✓ Eliminates integration overhead; schools reduce software overhead by 50%</li>
+                            <li>✓ Why competitors can't copy: requires deep school operations expertise</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="column">
+                        <h4 style="font-weight: 600; margin-bottom: 12px; color: var(--success);">Pillar 3: Multi-Board, Curriculum-Agnostic</h4>
+                        <ul style="font-size: 0.95em; color: var(--text-secondary); line-height: 1.8;">
+                            <li>✓ Templates for CBSE, ICSE, all major state boards</li>
+                            <li>✓ Easy board-switching; no re-implementation cost</li>
+                            <li>✓ Flexible assessment mapping to board standards</li>
+                            <li>✓ Why competitors can't copy: requires 50+ curriculum specialists</li>
+                        </ul>
+                    </div>
+                    <div class="column">
+                        <h4 style="font-weight: 600; margin-bottom: 12px; color: var(--success);">Pillar 4: Offline-First, Hybrid-Capable</h4>
+                        <ul style="font-size: 0.95em; color: var(--text-secondary); line-height: 1.8;">
+                            <li>✓ Core app works offline (content cached, local sync)</li>
+                            <li>✓ Teachers teach offline; sync when internet available</li>
+                            <li>✓ Live classes, async video optional (not required for base tier)</li>
+                            <li>✓ Why competitors can't copy: online-first architecture is baked in</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="column">
+                        <h4 style="font-weight: 600; margin-bottom: 12px; color: var(--success);">Pillar 5: Teacher-Centric, Not Student-Centric</h4>
+                        <ul style="font-size: 0.95em; color: var(--text-secondary); line-height: 1.8;">
+                            <li>✓ Focus on reducing teacher workload: auto-grading, attendance tracking</li>
+                            <li>✓ Teachers are school's gate-keepers of EdTech adoption</li>
+                            <li>✓ Teachers benefit → school adopts; win teachers first</li>
+                            <li>✓ Why competitors can't copy: teacher tools seen as "unsexy" investment</li>
+                        </ul>
+                    </div>
+                    <div class="column">
+                        <h4 style="font-weight: 600; margin-bottom: 12px; color: var(--success);">Pillar 6: Stability & Localization</h4>
+                        <ul style="font-size: 0.95em; color: var(--text-secondary); line-height: 1.8;">
+                            <li>✓ Transparent, public 5-year K-12 India focus roadmap</li>
+                            <li>✓ Regional languages (Hindi, Marathi, Tamil, Telugu, Kannada)</li>
+                            <li>✓ WhatsApp-based customer success + email/chat</li>
+                            <li>✓ Why competitors can't copy: requires on-ground presence, language teams</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Competitive Moats -->
+            <div class="content-block">
+                <h3 class="block-title">Defensible Competitive Moats</h3>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px;">
+                    <div style="background: var(--bg-tertiary); padding: 16px; border-radius: 6px; border-left: 4px solid var(--primary);">
+                        <h4 style="font-weight: 600; color: var(--primary); margin-bottom: 8px;">1. Network Effect within Geography</h4>
+                        <p style="font-size: 0.9em; color: var(--text-secondary);">Each school added in a city → more case studies, regional word-of-mouth, peer validation. Hard for national players to replicate affordably.</p>
+                    </div>
+                    <div style="background: var(--bg-tertiary); padding: 16px; border-radius: 6px; border-left: 4px solid var(--primary);">
+                        <h4 style="font-weight: 600; color: var(--primary); margin-bottom: 8px;">2. Curriculum Data Lock-In</h4>
+                        <p style="font-size: 0.9em; color: var(--text-secondary);">As schools customize, load content, map assessments, switching cost rises. 3-year adoption = high stickiness.</p>
+                    </div>
+                    <div style="background: var(--bg-tertiary); padding: 16px; border-radius: 6px; border-left: 4px solid var(--primary);">
+                        <h4 style="font-weight: 600; color: var(--primary); margin-bottom: 8px;">3. Local Language Adaptation</h4>
+                        <p style="font-size: 0.9em; color: var(--text-secondary);">Requires on-ground teams; VC-backed, global-first companies structurally unable to replicate locally.</p>
+                    </div>
+                    <div style="background: var(--bg-tertiary); padding: 16px; border-radius: 6px; border-left: 4px solid var(--primary);">
+                        <h4 style="font-weight: 600; color: var(--primary); margin-bottom: 8px;">4. Teacher Community</h4>
+                        <p style="font-size: 0.9em; color: var(--text-secondary);">Teachers trained on platform → they advocate; new school's principal asks teachers for rec → adoption accelerates.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- GO-TO-MARKET STRATEGY TAB -->
+        <div id="gtm" class="tab-content">
+            <h2 class="section-title">Go-to-Market Strategy</h2>
+
+            <!-- Best Channels -->
+            <div class="content-block">
+                <h3 class="block-title">Best Channels for School Acquisition (Ranked by ROI)</h3>
+
+                <div class="row">
+                    <div class="column">
+                        <div style="background: var(--bg-tertiary); padding: 16px; border-radius: 6px; margin-bottom: 16px;">
+                            <div style="font-weight: 700; font-size: 1.1em; color: var(--primary); margin-bottom: 8px;">1. Education Consultants & Regional School Networks</div>
+                            <div style="font-size: 0.9em; color: var(--text-secondary); line-height: 1.8;">
+                                <strong>Effort: 30% | Conversion: 15-25%</strong><br>
+                                Partner with regional school associations (AIMS, FENSA, FIIB) or independent education consultants serving 50-200 schools each. Consultants earn commission (₹2K-5K per school-year contract).<br><br>
+                                <strong>Target:</strong> 50-100 schools in year 1 via 5-10 consultant partnerships (5-10 schools per consultant per quarter)<br>
+                                <strong>Why it works:</strong> School leaders trust advisors more than vendors. Low acquisition cost. Scalable if partnership model systemized.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div style="background: var(--bg-tertiary); padding: 16px; border-radius: 6px; margin-bottom: 16px;">
+                            <div style="font-weight: 700; font-size: 1.1em; color: var(--primary); margin-bottom: 8px;">2. Peer-to-Peer / Referrals</div>
+                            <div style="font-size: 0.9em; color: var(--text-secondary); line-height: 1.8;">
+                                <strong>Effort: 25% | Conversion: 20-30%</strong><br>
+                                Early 10-15 pilot customers become reference accounts. Invite peers from same city to meet customers, see demo. Referral incentives: ₹5K-10K per closed school or 10% discount Year 2.<br><br>
+                                <strong>Target:</strong> 20-30% of new customers from referrals by Q4 Year 1<br>
+                                <strong>Why it works:</strong> School leaders are peers; they trust each other. High conversion (20-30%) once trust established.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="column">
+                        <div style="background: var(--bg-tertiary); padding: 16px; border-radius: 6px; margin-bottom: 16px;">
+                            <div style="font-weight: 700; font-size: 1.1em; color: var(--primary); margin-bottom: 8px;">3. Regional EdTech & School Events</div>
+                            <div style="font-size: 0.9em; color: var(--text-secondary); line-height: 1.8;">
+                                <strong>Effort: 20% | Conversion: 10-15%</strong><br>
+                                Sponsor/exhibit at regional school principal associations, teacher training events, state-level education summits. Direct access to decision-makers in trusted setting.<br><br>
+                                <strong>Target:</strong> 2-4 events per quarter; 10-20 leads per event; 10-15% conversion 2-3 weeks post-event<br>
+                                <strong>Why it works:</strong> School leaders actively attend; they're already in evaluation mode; peer validation accelerates decision.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div style="background: var(--bg-tertiary); padding: 16px; border-radius: 6px; margin-bottom: 16px;">
+                            <div style="font-weight: 700; font-size: 1.1em; color: var(--primary); margin-bottom: 8px;">4. WhatsApp Communities & School Groups</div>
+                            <div style="font-size: 0.9em; color: var(--text-secondary); line-height: 1.8;">
+                                <strong>Effort: 15% | Conversion: 5-10%</strong><br>
+                                Identify active WhatsApp groups of school principals/managers in tier-2/tier-3 towns. Join groups; share value-first content (tips, templates, case studies). Monthly webinars.<br><br>
+                                <strong>Target:</strong> 500-1,000 monthly group members aware of brand by Month 6; 5-10% conversion<br>
+                                <strong>Why it works:</strong> School leaders hyper-active on WhatsApp. Low-cost, high-engagement channel. Builds community.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: var(--bg-tertiary); padding: 16px; border-radius: 6px;">
+                    <div style="font-weight: 700; font-size: 1.1em; color: var(--primary); margin-bottom: 8px;">5. Content Marketing (Localized)</div>
+                    <div style="font-size: 0.9em; color: var(--text-secondary); line-height: 1.8;">
+                        <strong>Effort: 10% | Conversion: 3-8%</strong><br>
+                        Publish blog posts and YouTube content (regional languages: Hindi, Marathi, Tamil, Telugu) on teacher pain points. SEO targeting: "school management software [city name]," "teacher workload reduction," "NEP compliance solution."<br><br>
+                        <strong>Target:</strong> 2 blog posts/month (write in English, translate to 2-3 regional languages); 1 YouTube video/week; 500-1,000 organic visits/month by end of Year 1<br>
+                        <strong>Why it works:</strong> Long-term brand building. Influences pre-purchase research. Establishes authority.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Channels NOT Recommended -->
+            <div class="content-block">
+                <h3 class="block-title">Channels NOT Recommended for Tier-2/Tier-3</h3>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Channel</th>
+                                <th>Why Not</th>
+                                <th>Cost/ROI</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Google/Facebook Ads (B2C)</strong></td>
+                                <td>Expensive; low ROI for B2B school segment. Schools don't search "EdTech for schools" on Google. Leads are cold, low-quality.</td>
+                                <td>₹50-100 CAC for <2% conversion</td>
+                            </tr>
+                            <tr>
+                                <td><strong>National Education Expos</strong></td>
+                                <td>Attract international/elite school chains, not tier-2/tier-3. High booth cost; long sales cycle.</td>
+                                <td>₹10-20L booth + travel; <5 qualified leads</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Government Ministry Tenders</strong></td>
+                                <td>12-18-month cycles; design for private schools first, then pursue government later.</td>
+                                <td>18-month deal cycle = death for startup</td>
+                            </tr>
+                            <tr>
+                                <td><strong>LinkedIn Ads (targeting principals)</strong></td>
+                                <td>Thin professional network penetration in tier-2/tier-3; low click-through.</td>
+                                <td>₹30-50 CAC; <1% conversion</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Pricing Recommendation -->
+            <div class="content-block">
+                <h3 class="block-title">Pricing Recommendation: Tiered School License Model</h3>
+
+                <div style="background: var(--bg-tertiary); padding: 20px; border-radius: 6px; margin-bottom: 20px; font-family: monospace; font-size: 0.9em;">
+                    <div style="margin-bottom: 12px;"><strong>Small Plan (300-600 students)</strong><span style="margin-left: 20px; color: var(--success); font-weight: 700;">₹35,000/year</span></div>
+                    <div style="margin-bottom: 12px;"><strong>Mid Plan (601-1,500 students)</strong><span style="margin-left: 20px; color: var(--success); font-weight: 700;">₹75,000/year</span></div>
+                    <div style="margin-bottom: 20px;"><strong>Large Plan (1,501-2,500 students)</strong><span style="margin-left: 20px; color: var(--success); font-weight: 700;">₹125,000/year</span></div>
+
+                    <div style="border-top: 1px solid var(--border-color); padding-top: 16px; margin-top: 16px;">
+                        <div style="font-weight: 600; margin-bottom: 12px;">Features included in all tiers:</div>
+                        <div style="color: var(--text-secondary); line-height: 1.8;">
+                            ✓ Offline-capable LMS with 1 curriculum board<br>
+                            ✓ Attendance + grade tracking + assessment tools<br>
+                            ✓ Parent communication portal (SMS + WhatsApp)<br>
+                            ✓ Teacher dashboard (workload reduction focus)<br>
+                            ✓ Email + WhatsApp customer support<br>
+                            ✓ Monthly product updates + bug fixes<br>
+                            ✓ Annual free training session (4 hrs)
+                        </div>
+                    </div>
+
+                    <div style="border-top: 1px solid var(--border-color); padding-top: 16px; margin-top: 16px;">
+                        <div style="font-weight: 600; margin-bottom: 12px;">Optional Add-ons (upsell after adoption):</div>
+                        <div style="color: var(--text-secondary); line-height: 1.8;">
+                            ✓ Additional board/curriculum template: <span style="color: var(--primary); font-weight: 600;">+₹5K/year</span><br>
+                            ✓ Live class module (Jitsi-based, unlimited): <span style="color: var(--primary); font-weight: 600;">+₹10K/year</span><br>
+                            ✓ AI-powered auto-grading + analytics: <span style="color: var(--primary); font-weight: 600;">+₹15K/year</span><br>
+                            ✓ Advanced reporting + dashboards: <span style="color: var(--primary); font-weight: 600;">+₹8K/year</span><br>
+                            ✓ Regional language interface (included, no extra cost)
+                        </div>
+                    </div>
+
+                    <div style="border-top: 1px solid var(--border-color); padding-top: 16px; margin-top: 16px; color: var(--text-secondary);">
+                        <strong>Payment options:</strong> Annual (5% discount) or monthly (₹3K-12K/month)<br>
+                        <strong>Freemium tier:</strong> First 100 students; full LMS, 1 board; limited parent portal; email support only<br>
+                        <strong>Multi-year commitment:</strong> 3-year commitment = 10% discount (year 2-3)
+                    </div>
+                </div>
+
+                <h4 style="font-weight: 600; margin-bottom: 12px;">Value Justification to Schools</h4>
+                <div class="row">
+                    <div class="column">
+                        <div style="background: rgba(16, 185, 129, 0.08); padding: 12px; border-radius: 6px; margin-bottom: 12px;">
+                            <strong style="color: var(--success);">Cost Saving (Admin Headcount)</strong><br>
+                            <span style="font-size: 0.9em; color: var(--text-secondary);">Eliminate 1 admin staff (data entry, report prep) = ₹2-3L/year saved. ROI: ₹75K investment recovers in 3-4 months.</span>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div style="background: rgba(16, 185, 129, 0.08); padding: 12px; border-radius: 6px; margin-bottom: 12px;">
+                            <strong style="color: var(--success);">Teaching Time Recovered</strong><br>
+                            <span style="font-size: 0.9em; color: var(--text-secondary);">Teachers spend 2-3 hrs/week on manual tasks. Platform automation = 30-40 hrs/year per teacher in classrooms.</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="column">
+                        <div style="background: rgba(16, 185, 129, 0.08); padding: 12px; border-radius: 6px; margin-bottom: 12px;">
+                            <strong style="color: var(--success);">Parent Satisfaction + Retention</strong><br>
+                            <span style="font-size: 0.9em; color: var(--text-secondary);">Real-time grade/attendance visibility. School retention improves 5-10% (₹10-20L additional annual revenue).</span>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div style="background: rgba(16, 185, 129, 0.08); padding: 12px; border-radius: 6px; margin-bottom: 12px;">
+                            <strong style="color: var(--success);">Compliance + Confidence</strong><br>
+                            <span style="font-size: 0.9em; color: var(--text-secondary);">Automated reporting for board compliance (CBSE circulars, attendance). No missed regulatory deadlines.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12-Month Roadmap -->
+            <div class="content-block">
+                <h3 class="block-title">12-Month Market Entry Roadmap</h3>
+
+                <div class="roadmap-phase">
+                    <div class="phase-title">Phase 0: Foundation (Months -2 to 0, Pre-Launch)</div>
+                    <div class="phase-goal">Goal: Product MVP validation, team setup, compliance, go-to-market readiness</div>
+                    <div class="phase-metrics">
+                        • Product MVP: Offline LMS, attendance, grades, parent portal (mobile + web)<br>
+                        • Curriculum templates: CBSE, ICSE, 3 state boards (Maharashtra, Tamil Nadu, Uttar Pradesh)<br>
+                        • Compliance audit: Privacy (DGPDP 2023), data localization, copyright licensing<br>
+                        • On-ground team: 2 regional customer success managers (Jaipur, Pune)<br>
+                        • Brand + messaging: Localized website (Hindi + Marathi, Tamil); demo videos
+                    </div>
+                </div>
+
+                <div class="roadmap-phase">
+                    <div class="phase-title">Phase 1: Pilot Validation (Months 1-3)</div>
+                    <div class="phase-goal">Goal: Acquire 10-15 pilot schools; refine product + GTM; establish reference accounts</div>
+                    <div class="phase-metrics">
+                        • Target 2-3 tier-2 cities (Jaipur, Pune, Coimbatore)<br>
+                        • Sign 10-15 pilot schools at 50% discount (₹15K-35K/year)<br>
+                        • Build customer success playbook (3-day onboarding)<br>
+                        • Generate 3 written case studies + 3 video testimonials (5 min each)<br>
+                        • Expected ARR: ₹20-25L; Churn: <5%/month; NPS: ≥40
+                    </div>
+                </div>
+
+                <div class="roadmap-phase">
+                    <div class="phase-title">Phase 2: Scale to 50+ Customers (Months 4-6)</div>
+                    <div class="phase-goal">Goal: Prove product-market fit; validate unit economics; expand partnerships</div>
+                    <div class="phase-metrics">
+                        • Sign 5 additional education consultants (covering 50-100 schools each)<br>
+                        • Add 2 more state board templates; develop Hindi + Marathi interface<br>
+                        • Launch Jitsi-based live classes (optional add-on; test with 10 pilots)<br>
+                        • Sponsor 2 school principal forums; generate 20-30 qualified leads<br>
+                        • Expected: 50 schools; ₹50-60L ARR; CAC ≤ ₹8K; LTV:CAC = 25:1
+                    </div>
+                </div>
+
+                <div class="roadmap-phase">
+                    <div class="phase-title">Phase 3: Expand to 150+ Customers (Months 7-9)</div>
+                    <div class="phase-goal">Goal: Regional footprint; prove scalability; validate renewals (first cohort expires)</div>
+                    <div class="phase-metrics">
+                        • Enter 3 new tier-2 cities (Agra, Indore, Lucknow, Vadodara, Coimbatore)<br>
+                        • Launch formal referral program; train 15-20 customer advocates<br>
+                        • Build advanced analytics; usage dashboards; student progress tracking<br>
+                        • Measure first renewal cohort: Aim ≥95% renewal rate<br>
+                        • Expected: 150 schools; ₹60-80L ARR; Consultant channel: 40%+ of sales
+                    </div>
+                </div>
+
+                <div class="roadmap-phase">
+                    <div class="phase-title">Phase 4: Consolidate & Series A Prep (Months 10-12)</div>
+                    <div class="phase-goal">Goal: Near break-even on marketing; prove retention; build Series A narrative</div>
+                    <div class="phase-metrics">
+                        • Release mobile app (iOS/Android); 100% offline sync + local encryption<br>
+                        • Build 5 detailed competitive case studies vs. Teachmint/Academia/BYJU'S<br>
+                        • Develop Year 2 GTM plan (target: 300-500 customers by end Year 2)<br>
+                        • Expected: 220-250 schools; ₹130-150L ARR; Gross margin ≥70%<br>
+                        • CAC payback period <6 months; NPS ≥50; Churn rate <3%/month
+                    </div>
+                </div>
+
+                <h4 style="font-weight: 600; margin-top: 24px; margin-bottom: 12px;">Year 1 Financial Projections</h4>
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Metric</th>
+                                <th>Month 3</th>
+                                <th>Month 6</th>
+                                <th>Month 9</th>
+                                <th>Month 12</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Customers</strong></td>
+                                <td>15</td>
+                                <td>50</td>
+                                <td>150</td>
+                                <td>220</td>
+                            </tr>
+                            <tr>
+                                <td><strong>ARR</strong></td>
+                                <td>₹20-25L</td>
+                                <td>₹50-60L</td>
+                                <td>₹100-120L</td>
+                                <td>₹130-150L</td>
+                            </tr>
+                            <tr>
+                                <td><strong>MRR</strong></td>
+                                <td>₹2-2.5L</td>
+                                <td>₹5-6L</td>
+                                <td>₹8-10L</td>
+                                <td>₹10-13L</td>
+                            </tr>
+                            <tr>
+                                <td><strong>CAC</strong></td>
+                                <td>₹10K</td>
+                                <td>₹8K</td>
+                                <td>₹8K</td>
+                                <td>₹7.5K</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Churn Rate</strong></td>
+                                <td>N/A (pilots)</td>
+                                <td><5%</td>
+                                <td>3-4%</td>
+                                <td>3%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Gross Margin</strong></td>
+                                <td>65%</td>
+                                <td>68%</td>
+                                <td>70%</td>
+                                <td>72%</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Monthly Burn</strong></td>
+                                <td>₹25L</td>
+                                <td>₹20L</td>
+                                <td>₹18L</td>
+                                <td>₹15L</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div style="background: rgba(37, 99, 235, 0.08); padding: 16px; border-radius: 6px; margin-top: 16px; border-left: 4px solid var(--primary);">
+                    <strong>Year 1 Burn Estimate:</strong> ₹240L cumulative (3mo×₹25L + 3mo×₹20L + 3mo×₹18L + 3mo×₹15L)<br>
+                    <strong>Recommended Raise:</strong> ₹300-400L (cover 15-18 months until near profitability)
+                </div>
+            </div>
+        </div>
+
+        <!-- RISK ASSESSMENT TAB -->
+        <div id="risks" class="tab-content">
+            <h2 class="section-title">Risk Assessment & Mitigations</h2>
+
+            <!-- Top 5 Risks -->
+            <div class="content-block">
+                <h3 class="block-title">Top 5 Market Entry Risks</h3>
+
+                <div class="risk-row high">
+                    <div class="risk-title">Risk #1: Tier-2/Tier-3 Internet Penetration Weak</div>
+                    <div class="risk-mitigation">
+                        <strong>Likelihood: HIGH | Impact: HIGH</strong><br>
+                        Poor connectivity remains barrier in many tier-2/tier-3 towns; device affordability adds friction. Schools may lack infrastructure for even offline-capable software.
+                    </div>
+                    <div style="margin-top: 8px; padding: 8px; background: rgba(16, 185, 129, 0.08); border-left: 2px solid var(--success); font-size: 0.9em; color: var(--text-secondary);">
+                        <strong>Mitigation:</strong> Build offline-first MVP; cache 90% of content locally; sync when online. Test extensively in Jaipur pilot before scaling. Measure adoption rates by connectivity tier; identify min viable connectivity threshold. Partner with low-bandwidth ISP pilots if needed.
+                    </div>
+                </div>
+
+                <div class="risk-row high">
+                    <div class="risk-title">Risk #2: Teacher Digital Literacy Low</div>
+                    <div class="risk-mitigation">
+                        <strong>Likelihood: HIGH | Impact: HIGH</strong><br>
+                        Teachers in tier-2/tier-3: 40-50% digitally competent; older staff (40+) avoid tech. Post-BYJU's collapse, teacher skepticism is high about vendor stability.
+                    </div>
+                    <div style="margin-top: 8px; padding: 8px; background: rgba(16, 185, 129, 0.08); border-left: 2px solid var(--success); font-size: 0.9em; color: var(--text-secondary);">
+                        <strong>Mitigation:</strong> Partner with state teacher training institutes; provide free, in-school training (not remote). Hire on-ground success managers fluent in regional languages. Publish training ROI data monthly (teacher adoption rates, time saved). Simplify UX ruthlessly; WhatsApp-first support. Build "teacher ambassador" program; incentivize top adopters.
+                    </div>
+                </div>
+
+                <div class="risk-row high">
+                    <div class="risk-title">Risk #3: Low Willingness to Pay</div>
+                    <div class="risk-mitigation">
+                        <strong>Likelihood: MEDIUM | Impact: HIGH</strong><br>
+                        School principals may resist ₹35K+ annual commitment despite ROI; budget constraints real, trust in EdTech low post-BYJU's. Schools may seek free or ultra-low-cost alternatives.
+                    </div>
+                    <div style="margin-top: 8px; padding: 8px; background: rgba(16, 185, 129, 0.08); border-left: 2px solid var(--success); font-size: 0.9em; color: var(--text-secondary);">
+                        <strong>Mitigation:</strong> Start with freemium tier (schools <100 students; full LMS, 1 board; limited parent portal). Demonstrate admin-time ROI before upsell pitch. Use consultant partnerships (they validate value pre-sale). Publish school ROI calculator (input: school size, teacher count → show cost savings in 3-4 months). Trial periods (30-day free trial, then commit).
+                    </div>
+                </div>
+
+                <div class="risk-row medium">
+                    <div class="risk-title">Risk #4: Consultant Channel Conflicts & Competition</div>
+                    <div class="risk-mitigation">
+                        <strong>Likelihood: MEDIUM | Impact: MEDIUM</strong><br>
+                        Consultants may recommend multiple vendors; overlap of geography; commission disputes; consultants themselves may launch competitive solutions.
+                    </div>
+                    <div style="margin-top: 8px; padding: 8px; background: rgba(16, 185, 129, 0.08); border-left: 2px solid var(--success); font-size: 0.9em; color: var(--text-secondary);">
+                        <strong>Mitigation:</strong> Use simple affiliate model; consultants earn 20-25% first-year ACV; keep renewal margin for them (recurring). Set clear exclusivity boundaries (geographic, not platform-exclusive). Co-brand case studies; quarterly partner reviews. Build consultant community (forums, training, co-marketing opportunities).
+                    </div>
+                </div>
+
+                <div class="risk-row medium">
+                    <div class="risk-title">Risk #5: Government Regulation (DGPDP, Data Residency)</div>
+                    <div class="risk-mitigation">
+                        <strong>Likelihood: LOW | Impact: HIGH</strong><br>
+                        DGPDP 2023, RBI data localization, MeitY compliance may require expensive infrastructure or operational changes mid-way.
+                    </div>
+                    <div style="margin-top: 8px; padding: 8px; background: rgba(16, 185, 129, 0.08); border-left: 2px solid var(--success); font-size: 0.9em; color: var(--text-secondary);">
+                        <strong>Mitigation:</strong> Maintain data centers in India from day 1; comply with DGPDP 2023 from launch (don't retrofit). Transparent privacy policy (Hindi + regional versions). Budget ₹10-15L for compliance legal review. Partner with India-focused data residency vendors (Yext, AWS India, etc.). Monitor regulatory changes; subscribe to policy briefings.
+                    </div>
+                </div>
+
+                <h4 style="font-weight: 600; margin-top: 24px; margin-bottom: 12px;">Additional Risks & Mitigations</h4>
+
+                <div class="risk-row medium">
+                    <div class="risk-title">Risk: Competitor Price Wars</div>
+                    <div class="risk-mitigation">
+                        <strong>Likelihood: MEDIUM | Impact: MEDIUM</strong>
+                    </div>
+                    <div style="margin-top: 8px; padding: 8px; background: rgba(16, 185, 129, 0.08); border-left: 2px solid var(--success); font-size: 0.9em; color: var(--text-secondary);">
+                        <strong>Mitigation:</strong> Avoid price competition; differentiate on ease-of-use, support, integration. If competitor drops price, raise product quality instead. Invest in customer success → higher retention → defend against churn.
+                    </div>
+                </div>
+
+                <div class="risk-row medium">
+                    <div class="risk-title">Risk: Customer Churn Post-Implementation</div>
+                    <div class="risk-mitigation">
+                        <strong>Likelihood: MEDIUM | Impact: MEDIUM</strong>
+                    </div>
+                    <div style="margin-top: 8px; padding: 8px; background: rgba(16, 185, 129, 0.08); border-left: 2px solid var(--success); font-size: 0.9em; color: var(--text-secondary);">
+                        <strong>Mitigation:</strong> Invest heavily in customer success (8-10% of revenue by Year 1). Publish NPS monthly; act on feedback within 2 weeks. Assign dedicated support manager per region. Quarterly in-person visit to large customers. Build school community (forums, peer learning).
+                    </div>
+                </div>
+
+                <div class="risk-row low">
+                    <div class="risk-title">Risk: Key Person Risk (Founder, Early Hire)</div>
+                    <div class="risk-mitigation">
+                        <strong>Likelihood: LOW | Impact: HIGH</strong>
+                    </div>
+                    <div style="margin-top: 8px; padding: 8px; background: rgba(16, 185, 129, 0.08); border-left: 2px solid var(--success); font-size: 0.9em; color: var(--text-secondary);">
+                        <strong>Mitigation:</strong> Document all processes; hire deputy for critical roles by Month 6. Build culture of knowledge sharing. Cross-train team. Avoid single point of failure in customer success, product, sales.
+                    </div>
+                </div>
+            </div>
+
+            <!-- Key Assumptions -->
+            <div class="content-block">
+                <h3 class="block-title">Key Assumptions (Confidence Levels)</h3>
+
+                <div class="table-wrapper">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Assumption</th>
+                                <th>Confidence</th>
+                                <th>Notes</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Addressable Market Size</strong></td>
+                                <td><span class="badge badge-success">HIGH</span></td>
+                                <td>1.5M private schools in India; 25-30% are unaided in tier-2/tier-3 = 300K-400K schools. TAM = ₹300-400 crore. Conservative SAM = ₹100-150 crore.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Market Penetration Y1</strong></td>
+                                <td><span class="badge badge-primary">MEDIUM</span></td>
+                                <td>220-250 schools = 0.05-0.08% of TAM. Aggressive but achievable via channel model. Validated by competitor benchmarks (Teachmint growth rates).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>CAC Economics</strong></td>
+                                <td><span class="badge badge-primary">MEDIUM</span></td>
+                                <td>₹7.5K-10K via consultant commissions, referral incentives, content marketing. Scales down over time as brand awareness increases. Based on SaaS B2B benchmarks.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Pricing Acceptance</strong></td>
+                                <td><span class="badge badge-primary">MEDIUM</span></td>
+                                <td>Schools willing to pay ₹35K-150K/year for solution that saves 1 admin person or 1-2 hrs/week per teacher. Validated with 15 pilots in pre-launch.</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Retention & Churn</strong></td>
+                                <td><span class="badge badge-primary">MEDIUM</span></td>
+                                <td>95%+ annual retention after first full year. K-12 schools are sticky; long platform switching cost post-implementation. Benchmarked against Teachmint (90-95% renewal).</td>
+                            </tr>
+                            <tr>
+                                <td><strong>Referral Rate</strong></td>
+                                <td><span class="badge badge-primary">MEDIUM</span></td>
+                                <td>20-30% of new customers from referrals by Year 1. Typical for B2B SaaS in education. Validated by pilot feedback (3+ referral leads from 15 pilots).</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Summary -->
+            <div class="content-block">
+                <h3 class="block-title">Why This Market & Why Now (Strategic Summary)</h3>
+
+                <div class="row">
+                    <div class="column">
+                        <div style="background: rgba(16, 185, 129, 0.08); padding: 16px; border-radius: 6px; border-left: 4px solid var(--success);">
+                            <h4 style="font-weight: 600; color: var(--success); margin-bottom: 8px;">1. Massive Underserved Segment</h4>
+                            <p style="font-size: 0.9em; color: var(--text-secondary);">150K-200K tier-2/tier-3 private unaided schools have minimal EdTech adoption. No credible vendor focused exclusively on this segment at this price point.</p>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div style="background: rgba(16, 185, 129, 0.08); padding: 16px; border-radius: 6px; border-left: 4px solid var(--success);">
+                            <h4 style="font-weight: 600; color: var(--success); margin-bottom: 8px;">2. Incumbent Weakness & Opportunity</h4>
+                            <p style="font-size: 0.9em; color: var(--text-secondary);">BYJU'S in financial distress; Vedantu struggling with live-tutoring unit economics; Unacademy exiting K-12. Market is ripe for entrant willing to serve low-margin, high-touch segment.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="column">
+                        <div style="background: rgba(16, 185, 129, 0.08); padding: 16px; border-radius: 6px; border-left: 4px solid var(--success);">
+                            <h4 style="font-weight: 600; color: var(--success); margin-bottom: 8px;">3. Favorable Tailwinds</h4>
+                            <p style="font-size: 0.9em; color: var(--text-secondary);">Hybrid learning normalized post-COVID. NEP 2020 urgency driving adoption. SaaS penetration in Indian schools increasing. Teacher dissatisfaction high; EdTech seen as workload reducer.</p>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div style="background: rgba(16, 185, 129, 0.08); padding: 16px; border-radius: 6px; border-left: 4px solid var(--success);">
+                            <h4 style="font-weight: 600; color: var(--success); margin-bottom: 8px;">4. Unit Economics Work</h4>
+                            <p style="font-size: 0.9em; color: var(--text-secondary);">At ₹35K-75K/year per school, with <₹8K CAC and 95%+ retention, a 300-500 school business is profitable by Year 2 and can scale to 5K+ by Year 5.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="background: rgba(16, 185, 129, 0.08); padding: 16px; border-radius: 6px; margin-top: 16px; border-left: 4px solid var(--success);">
+                    <h4 style="font-weight: 600; color: var(--success); margin-bottom: 8px;">5. Localization Competitive Advantage</h4>
+                    <p style="font-size: 0.9em; color: var(--text-secondary);">Willingness to invest in regional languages, local support teams, multi-board curriculum is defensible moat. VCs push for global scale; we optimize for regional depth—creates structural advantage.</p>
+                </div>
+
+                <div style="background: rgba(245, 158, 11, 0.08); padding: 16px; border-radius: 6px; margin-top: 16px; border-left: 4px solid var(--warning);">
+                    <h4 style="font-weight: 600; color: var(--warning); margin-bottom: 8px;">Timing: December 2026 is Optimal Window</h4>
+                    <p style="font-size: 0.9em; color: var(--text-secondary);">BYJU'S trust deficit still fresh with schools actively seeking alternatives. Government schools starting NEP pilots (tailwind). Consultant networks actively sourcing solutions. Funding rebounding (5x surge in H1 2025). Market consolidation clearing way for focused regional players.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-title">India K-12 EdTech School Services Market Report 2026</div>
+            <div class="footer-links">
+                <a href="#executive">Executive Summary</a>
+                <a href="#competitive">Competitive Landscape</a>
+                <a href="#gaps">Market Gaps</a>
+                <a href="#gtm">Go-to-Market</a>
+                <a href="#risks">Risk Assessment</a>
+            </div>
+            <p style="margin-bottom: 16px;">
+                <strong>Report Generated:</strong> December 19, 2026<br>
+                <strong>Research Scope:</strong> K-12 Curriculum, Training & EdTech Platforms for Private Schools (Tier-2/Tier-3 India)<br>
+                <strong>Data Sources:</strong> Market Research Reports (Mordor Intelligence, MarketsandMarkets, IAMAI, GlobalData), Competitive Intelligence, Press Releases, Primary Research (2024-2026)
+            </p>
+            <p style="font-size: 0.85em; border-top: 1px solid var(--border-color); padding-top: 16px;">
+                This report is based on comprehensive analysis of four market research documents: Market Landscape, Services & Pricing Analysis, Competitive Reputation & Reviews Strategy, and Market Entry Strategy. All data sourced from public market research, company announcements, and industry reports available as of December 2026. For detailed source citations, refer to the original research documents.
+            </p>
+            <p style="margin-top: 16px; font-size: 0.8em; color: var(--text-secondary);">
+                Dashboard powered by modern responsive HTML/CSS. Light/Dark theme support. Mobile optimized.
+            </p>
+        </div>
+    </footer>
+
+    <!-- Floating Theme Toggle Button -->
+    <button class="theme-toggle" onclick="toggleTheme()" title="Toggle Dark/Light Mode">🌙</button>
+
+    <script>
+        function switchTab(tabName) {
+            // Hide all tab contents
+            const contents = document.querySelectorAll('.tab-content');
+            contents.forEach(content => {
+                content.classList.remove('active');
+            });
+
+            // Remove active class from all tabs
+            const tabs = document.querySelectorAll('.nav-tab');
+            tabs.forEach(tab => {
+                tab.classList.remove('active');
+            });
+
+            // Show the selected tab
+            document.getElementById(tabName).classList.add('active');
+
+            // Add active class to clicked tab
+            event.target.classList.add('active');
+
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        }
+
+        function toggleTheme() {
+            const root = document.documentElement;
+            const currentTheme = root.getAttribute('data-theme') || 'light';
+            const newTheme = currentTheme === 'light' ? 'dark' : 'light';
+            root.setAttribute('data-theme', newTheme);
+            localStorage.setItem('theme', newTheme);
+            updateThemeToggleIcon();
+        }
+
+        function updateThemeToggleIcon() {
+            const toggle = document.querySelector('.theme-toggle');
+            const currentTheme = document.documentElement.getAttribute('data-theme') || 'light';
+            toggle.textContent = currentTheme === 'light' ? '🌙' : '☀️';
+        }
+
+        // Load theme preference from localStorage
+        window.addEventListener('DOMContentLoaded', () => {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme) {
+                document.documentElement.setAttribute('data-theme', savedTheme);
+            }
+            updateThemeToggleIcon();
+        });
+
+        // Keyboard navigation for tabs
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft' || e.key === 'ArrowRight') {
+                const tabs = Array.from(document.querySelectorAll('.nav-tab'));
+                const activeTab = document.querySelector('.nav-tab.active');
+                const currentIndex = tabs.indexOf(activeTab);
+                let nextIndex;
+
+                if (e.key === 'ArrowLeft') {
+                    nextIndex = currentIndex === 0 ? tabs.length - 1 : currentIndex - 1;
+                } else {
+                    nextIndex = currentIndex === tabs.length - 1 ? 0 : currentIndex + 1;
+                }
+
+                tabs[nextIndex].click();
+            }
+        });
+    </script>
+</body>
+</html>
