@@ -1,0 +1,1300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>India K-12 EdTech Market Report 2026</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #1a365d;
+            --secondary: #2563eb;
+            --success: #059669;
+            --warning: #d97706;
+            --danger: #dc2626;
+            --light-bg: #f8fafc;
+            --border: #e2e8f0;
+            --text-primary: #1f2937;
+            --text-secondary: #6b7280;
+            --accent-1: #3b82f6;
+            --accent-2: #f59e0b;
+            --accent-3: #10b981;
+            --accent-4: #ef4444;
+        }
+
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --primary: #0f172a;
+                --secondary: #3b82f6;
+                --light-bg: #1e293b;
+                --border: #334155;
+                --text-primary: #f1f5f9;
+                --text-secondary: #cbd5e1;
+            }
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: var(--light-bg);
+            color: var(--text-primary);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 2rem 1rem;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+            padding: 3rem 1rem;
+            margin-bottom: 2rem;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        header .subtitle {
+            font-size: 1.1rem;
+            opacity: 0.95;
+            margin-bottom: 1rem;
+        }
+
+        header .meta {
+            font-size: 0.9rem;
+            opacity: 0.85;
+        }
+
+        section {
+            margin-bottom: 3rem;
+        }
+
+        .section-title {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.75rem;
+            border-bottom: 3px solid var(--secondary);
+            color: var(--primary);
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin-bottom: 2rem;
+        }
+
+        .grid.cols-4 {
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        }
+
+        .card {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        }
+
+        .metric-card {
+            text-align: center;
+            border-left: 4px solid var(--secondary);
+        }
+
+        .metric-card.tier1 { border-left-color: var(--accent-1); }
+        .metric-card.tier2 { border-left-color: var(--accent-2); }
+        .metric-card.tier3 { border-left-color: var(--accent-3); }
+
+        .metric-value {
+            font-size: 2.2rem;
+            font-weight: 700;
+            color: var(--secondary);
+            margin: 0.5rem 0;
+        }
+
+        .metric-label {
+            font-size: 0.95rem;
+            color: var(--text-secondary);
+            font-weight: 500;
+        }
+
+        .metric-change {
+            font-size: 0.85rem;
+            margin-top: 0.5rem;
+            padding: 0.5rem;
+            background: #f0f9ff;
+            border-radius: 4px;
+            color: var(--accent-3);
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+        }
+
+        thead {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%);
+            color: white;
+        }
+
+        th {
+            padding: 1rem;
+            text-align: left;
+            font-weight: 600;
+            font-size: 0.95rem;
+        }
+
+        td {
+            padding: 0.9rem 1rem;
+            border-top: 1px solid var(--border);
+            font-size: 0.95rem;
+        }
+
+        tbody tr:hover {
+            background: var(--light-bg);
+        }
+
+        .tier-badge {
+            display: inline-block;
+            padding: 0.4rem 0.8rem;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+
+        .tier-badge.leader {
+            background: #dbeafe;
+            color: #1e40af;
+        }
+
+        .tier-badge.challenger {
+            background: #fef3c7;
+            color: #92400e;
+        }
+
+        .tier-badge.niche {
+            background: #d1fae5;
+            color: #065f46;
+        }
+
+        .company-row {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr 1fr;
+            gap: 1rem;
+            align-items: center;
+            padding: 1rem;
+            border-bottom: 1px solid var(--border);
+        }
+
+        .company-row:last-child {
+            border-bottom: none;
+        }
+
+        .company-name {
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .company-metrics {
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
+
+        .pricing-band {
+            margin: 1rem 0;
+            padding: 1rem;
+            border-left: 3px solid var(--secondary);
+            background: var(--light-bg);
+            border-radius: 4px;
+        }
+
+        .pricing-band.budget { border-left-color: var(--accent-3); }
+        .pricing-band.mid { border-left-color: var(--accent-2); }
+        .pricing-band.premium { border-left-color: var(--accent-1); }
+
+        .chart-container {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+
+        .bar-chart {
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-around;
+            height: 250px;
+            gap: 1rem;
+        }
+
+        .bar {
+            flex: 1;
+            background: linear-gradient(180deg, var(--secondary) 0%, var(--accent-1) 100%);
+            border-radius: 4px 4px 0 0;
+            position: relative;
+            min-height: 20px;
+            transition: all 0.3s;
+        }
+
+        .bar:hover {
+            opacity: 0.8;
+        }
+
+        .bar-label {
+            position: absolute;
+            bottom: -30px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-size: 0.85rem;
+            font-weight: 500;
+        }
+
+        .bar-value {
+            position: absolute;
+            top: -25px;
+            left: 0;
+            right: 0;
+            text-align: center;
+            font-weight: 600;
+            font-size: 0.9rem;
+        }
+
+        .gap-analysis {
+            margin: 1.5rem 0;
+        }
+
+        .gap-item {
+            padding: 1rem;
+            margin: 0.5rem 0;
+            border-left: 4px solid var(--warning);
+            background: #fffbeb;
+            border-radius: 4px;
+        }
+
+        .gap-item strong {
+            color: var(--primary);
+        }
+
+        .recommendation-box {
+            background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+            border: 2px solid var(--accent-3);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1rem 0;
+        }
+
+        .recommendation-box h4 {
+            color: var(--primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .recommendation-box ul {
+            margin-left: 1.5rem;
+        }
+
+        .recommendation-box li {
+            margin: 0.5rem 0;
+            color: var(--text-primary);
+        }
+
+        .pricing-comparison {
+            margin: 1.5rem 0;
+        }
+
+        .price-tier-item {
+            background: white;
+            border: 1px solid var(--border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 1rem 0;
+            border-left: 4px solid var(--secondary);
+        }
+
+        .price-tier-item.tier-1 { border-left-color: var(--accent-1); }
+        .price-tier-item.tier-2 { border-left-color: var(--accent-2); }
+        .price-tier-item.tier-3 { border-left-color: var(--accent-3); }
+
+        .price-tier-title {
+            font-weight: 700;
+            font-size: 1.2rem;
+            margin-bottom: 0.5rem;
+            color: var(--primary);
+        }
+
+        .price-tier-price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--secondary);
+            margin: 0.5rem 0;
+        }
+
+        .feature-list {
+            list-style: none;
+            margin: 1rem 0 0 0;
+            font-size: 0.95rem;
+        }
+
+        .feature-list li {
+            padding: 0.4rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+
+        .feature-list li:before {
+            content: "✓";
+            position: absolute;
+            left: 0;
+            color: var(--accent-3);
+            font-weight: bold;
+        }
+
+        .key-insights {
+            background: linear-gradient(135deg, #fef3c7 0%, #fde68a 100%);
+            border: 2px solid var(--warning);
+            border-radius: 8px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .key-insights h3 {
+            color: var(--primary);
+            margin-bottom: 1rem;
+        }
+
+        .insight-item {
+            margin: 0.8rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .insight-item:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: var(--warning);
+            font-weight: bold;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+            border-top: 1px solid var(--border);
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+
+        .matrix {
+            overflow-x: auto;
+        }
+
+        .matrix table {
+            margin: 1.5rem 0;
+            font-size: 0.9rem;
+        }
+
+        .matrix td, .matrix th {
+            padding: 0.75rem;
+        }
+
+        .strong-yes {
+            color: var(--accent-3);
+            font-weight: 600;
+        }
+
+        .weak-yes {
+            color: var(--accent-2);
+            font-weight: 500;
+        }
+
+        .no-data {
+            color: var(--text-secondary);
+            font-style: italic;
+        }
+
+        @media (max-width: 768px) {
+            header h1 {
+                font-size: 1.8rem;
+            }
+
+            .section-title {
+                font-size: 1.4rem;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+
+            .bar-chart {
+                flex-direction: column;
+                height: auto;
+                align-items: stretch;
+            }
+
+            .bar {
+                height: 60px;
+            }
+
+            .bar-label {
+                position: static;
+                margin-top: 0.5rem;
+            }
+
+            .bar-value {
+                position: static;
+                margin-bottom: 0.5rem;
+            }
+
+            .company-row {
+                grid-template-columns: 1fr;
+            }
+
+            table {
+                font-size: 0.85rem;
+            }
+
+            th, td {
+                padding: 0.6rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header>
+            <h1>India K-12 EdTech Market Report</h1>
+            <div class="subtitle">Market Landscape, Competitive Positioning & Market Entry Strategy</div>
+            <div class="meta">Research Date: December 22, 2026 | Market Coverage: 2024-2026 | Focus: B2B2C & Tier 2/3 Schools</div>
+        </header>
+
+        <!-- Executive Summary -->
+        <section>
+            <h2 class="section-title">Executive Summary</h2>
+            <div class="key-insights">
+                <h3>Critical Market Findings</h3>
+                <div class="insight-item"><strong>Market Inflection Point:</strong> India's K-12 edtech sector has transitioned from funding-driven growth to model-driven consolidation, with the market stabilizing around sustainable B2B2C models after the BYJU'S collapse.</div>
+                <div class="insight-item"><strong>Massive Underserved Opportunity:</strong> Tier-2/3 cities represent 65-70% of new middle-income growth (2024-2029), yet only account for 30-45% of edtech penetration across top platforms.</div>
+                <div class="insight-item"><strong>Market Bifurcation:</strong> Clear separation between premium institutional players (₹50K-100K+/school/year for Tier-1 schools) and affordable mass-market players (₹150-600/student/year for Tier-2/3).</div>
+                <div class="insight-item"><strong>Competitive Consolidation:</strong> 97% decline in new startup formation (1,877 in 2021 → 55 in 2025); major M&A activity (upGrad acquiring Unacademy); IPO wave validates market maturation.</div>
+                <div class="insight-item"><strong>Outcome-First Shift:</strong> Schools and investors now demand measurable learning outcomes, not engagement metrics; support quality and transparent refund policies are top differentiators.</div>
+            </div>
+        </section>
+
+        <!-- Market Overview Dashboard -->
+        <section>
+            <h2 class="section-title">Market Overview Dashboard</h2>
+
+            <div class="grid cols-4">
+                <div class="card metric-card tier1">
+                    <div class="metric-label">2024 Market Size</div>
+                    <div class="metric-value">$7.5B</div>
+                    <div class="metric-change">Projected 2030: $25-30B | CAGR: 16.4-28.9%</div>
+                </div>
+                <div class="card metric-card tier2">
+                    <div class="metric-label">2024 Funding</div>
+                    <div class="metric-value">$768M</div>
+                    <div class="metric-change">Down 81% from $4.1B (2021) peak</div>
+                </div>
+                <div class="card metric-card tier3">
+                    <div class="metric-label">Market Penetration</div>
+                    <div class="metric-value">&lt;1%</div>
+                    <div class="metric-change">Even LEAD School reaches <1% of addressable market</div>
+                </div>
+                <div class="card metric-card">
+                    <div class="metric-label">Tier-2/3 Growth</div>
+                    <div class="metric-value">65-70%</div>
+                    <div class="metric-change">% of new middle-income segment (2024-2029)</div>
+                </div>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <h3 style="margin-bottom: 1rem; color: var(--primary);">Market Scale & Student Population</h3>
+                    <ul style="margin-left: 1.5rem;">
+                        <li><strong>Total K-12 Students:</strong> 260 million</li>
+                        <li><strong>Total K-12 Schools:</strong> 1.5 million</li>
+                        <li><strong>Private Schools:</strong> 350,000+ (3.5+ lakh)</li>
+                        <li><strong>Market Addressable:</strong> Mostly Tier-1/2 private schools (critical segment)</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 style="margin-bottom: 1rem; color: var(--primary);">Key Growth Drivers</h3>
+                    <ul style="margin-left: 1.5rem;">
+                        <li>Middle-income expansion in Tier-2/3 cities</li>
+                        <li>Rising parental spending on supplementary education</li>
+                        <li>Post-COVID hybrid learning adoption</li>
+                        <li>NEP 2020 policy alignment (competency-based learning)</li>
+                        <li>AI integration for personalized learning paths</li>
+                        <li>School-first (B2B2C) institutional adoption</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="chart-container">
+                <h3 style="margin-bottom: 1.5rem; color: var(--primary);">Edtech Growth Projections by Segment (CAGR 2024-2030)</h3>
+                <div class="bar-chart">
+                    <div class="bar" style="height: 85%;">
+                        <div class="bar-value">28.9%</div>
+                        <div class="bar-label">Broader EdTech</div>
+                    </div>
+                    <div class="bar" style="height: 75%;">
+                        <div class="bar-value">18.6%</div>
+                        <div class="bar-label">K-12 EdTech (Mordor)</div>
+                    </div>
+                    <div class="bar" style="height: 72%;">
+                        <div class="bar-value">18.4%</div>
+                        <div class="bar-label">Online K-12 Delivery</div>
+                    </div>
+                    <div class="bar" style="height: 58%;">
+                        <div class="bar-value">16.4%</div>
+                        <div class="bar-label">EdTech + Smart Classrooms</div>
+                    </div>
+                    <div class="bar" style="height: 28%;">
+                        <div class="bar-value">8.0%</div>
+                        <div class="bar-label">Broader K-12 Education</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Competitive Landscape -->
+        <section>
+            <h2 class="section-title">Competitive Landscape: 11+ Key Players</h2>
+
+            <div class="card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tier</th>
+                            <th>Company</th>
+                            <th>Positioning</th>
+                            <th>Reach</th>
+                            <th>Valuation / Revenue</th>
+                            <th>Key Strength</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span class="tier-badge leader">Leader</span></td>
+                            <td><strong>LEAD School</strong></td>
+                            <td>B2B2C Integrated Platform</td>
+                            <td>9,000+ schools, 3.5M+ students</td>
+                            <td>$762M (unicorn), ₹415Cr ARR</td>
+                            <td>Full-stack curriculum + tech; institutional approach</td>
+                        </tr>
+                        <tr>
+                            <td><span class="tier-badge leader">Leader</span></td>
+                            <td><strong>Extramarks</strong></td>
+                            <td>Multi-channel (School + Consumer)</td>
+                            <td>10K+ school partnerships</td>
+                            <td>₹179Cr subscription revenue (FY24)</td>
+                            <td>Multi-subject content; dual B2B/B2C model</td>
+                        </tr>
+                        <tr>
+                            <td><span class="tier-badge leader">Leader</span></td>
+                            <td><strong>Next Education</strong></td>
+                            <td>ERP/LMS + Content</td>
+                            <td>18,000+ schools, 12M+ students</td>
+                            <td>$19.96M ARR, near break-even</td>
+                            <td>Largest B2B platform; modular architecture</td>
+                        </tr>
+                        <tr>
+                            <td><span class="tier-badge challenger">Challenger</span></td>
+                            <td><strong>XSEED Education</strong></td>
+                            <td>Premium Pedagogy</td>
+                            <td>2M+ students, 220+ districts</td>
+                            <td>$20M total funding, SGD 12.1M revenue (FY23)</td>
+                            <td>Curriculum innovation; premium positioning</td>
+                        </tr>
+                        <tr>
+                            <td><span class="tier-badge challenger">Challenger</span></td>
+                            <td><strong>Tata ClassEdge</strong></td>
+                            <td>Hardware-Bundled Enterprise</td>
+                            <td>1,700 schools, 1.7M students</td>
+                            <td>Tata-backed, undisclosed revenue</td>
+                            <td>Tata brand + government CSR programs</td>
+                        </tr>
+                        <tr>
+                            <td><span class="tier-badge challenger">Challenger</span></td>
+                            <td><strong>iDream Education</strong></td>
+                            <td>Offline-First, Multilingual</td>
+                            <td>2,000+ schools, 500K+ students</td>
+                            <td>₹12.4Cr revenue (FY25)</td>
+                            <td>Tier-2/3 focus; hardware bundling; local languages</td>
+                        </tr>
+                        <tr>
+                            <td><span class="tier-badge challenger">Challenger</span></td>
+                            <td><strong>Dreamtime Learning</strong></td>
+                            <td>Conscious Education (K-8)</td>
+                            <td>80 licensing schools, 2 microschools</td>
+                            <td>Nikhil Kamath (Gruhas) funding, pre-Series A</td>
+                            <td>Alternative pedagogy; founder credibility</td>
+                        </tr>
+                        <tr>
+                            <td><span class="tier-badge niche">Niche</span></td>
+                            <td><strong>EuroKids</strong></td>
+                            <td>Preschool Chain (Early Years)</td>
+                            <td>2,000+ preschools across India</td>
+                            <td>Backed by KKR Capital, undisclosed</td>
+                            <td>Franchise model; preschool specialization</td>
+                        </tr>
+                        <tr>
+                            <td><span class="tier-badge niche">Niche</span></td>
+                            <td><strong>Pearson India</strong></td>
+                            <td>Global Content + Partnerships</td>
+                            <td>Sold K-12 to LEAD (Jan 2023)</td>
+                            <td>Exited K-12; now test prep focus</td>
+                            <td>Global curriculum; brand credibility (pre-exit)</td>
+                        </tr>
+                        <tr>
+                            <td><span class="tier-badge niche">Niche</span></td>
+                            <td><strong>S Chand & Navneet</strong></td>
+                            <td>Traditional Publisher + Digital</td>
+                            <td>Navneet: 10M+ students, 40K+ schools</td>
+                            <td>Listed companies with declining print revenue</td>
+                            <td>Textbook relationships; digital transition</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="key-insights" style="margin-top: 2rem; background: linear-gradient(135deg, #dbeafe 0%, #bfdbfe 100%); border-color: var(--accent-1);">
+                <h3>Competitive Clusters & Positioning</h3>
+                <div class="insight-item"><strong>Cluster A - Full-Stack Institutional (Tier 1 Schools):</strong> LEAD, Tata ClassEdge, Extramarks Smart Class. Bundled curriculum + software + training + hardware. Price: ₹50K-100K+/school/year. Strategy: School adoption of integrated solutions.</div>
+                <div class="insight-item"><strong>Cluster B - Modular LMS/ERP (Tier 2 Schools):</strong> Next Education, Navneet, iDream. ERP/LMS primary; content optional. Price: ₹5K-50K/school/year. Strategy: School operations + learning management.</div>
+                <div class="insight-item"><strong>Cluster C - Curriculum + Teacher Training (Niche):</strong> XSEED, EuroKids, Dreamtime. Pedagogical differentiation. Price: Per-school licensing. Strategy: Premium pedagogy positioning.</div>
+                <div class="insight-item"><strong>Cluster D - Consumer/Direct (High Volume):</strong> S Chand (Learnflix), Extramarks app, Dreamtime online. Subscription + freemium. Price: ₹500-₹5,000/year per student. Strategy: Direct-to-student model.</div>
+            </div>
+        </section>
+
+        <!-- Services & Pricing Comparison -->
+        <section>
+            <h2 class="section-title">Services & Pricing Comparison</h2>
+
+            <div class="card" style="margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 1rem; color: var(--primary);">Service Offerings Matrix</h3>
+                <div class="matrix" style="max-height: 400px; overflow-y: auto;">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Company</th>
+                                <th>Curriculum</th>
+                                <th>Digital Content</th>
+                                <th>Teacher Training</th>
+                                <th>Assessments</th>
+                                <th>LMS/ERP</th>
+                                <th>Hardware</th>
+                                <th>Implementation</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>LEAD School</strong></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Next Education</strong></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>XSEED</strong></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Tata ClassEdge</strong></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>iDream</strong></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Extramarks</strong></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Navneet</strong></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="weak-yes">~</span></td>
+                                <td><span class="strong-yes">✓</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="pricing-comparison">
+                <h3 style="margin-bottom: 1rem; color: var(--primary);">Pricing Ranges by Segment & Model</h3>
+
+                <div class="price-tier-item tier-1">
+                    <div class="price-tier-title">Budget Tier (Low-Fee Private Schools, Tier-2/3)</div>
+                    <div class="price-tier-price">₹200-500 / student / year</div>
+                    <ul class="feature-list">
+                        <li>Foundational digital learning + assessments</li>
+                        <li>Limited teacher training (self-serve)</li>
+                        <li>Minimal hardware bundling</li>
+                        <li>Target: iDream, S Chand (Learnflix), Dreamtime</li>
+                    </ul>
+                </div>
+
+                <div class="price-tier-item tier-2">
+                    <div class="price-tier-title">Mid-Market Tier (Tier-2 Private Schools, Multi-Class)</div>
+                    <div class="price-tier-price">₹5,000-50,000 / school / year</div>
+                    <ul class="feature-list">
+                        <li>Modular ERP/LMS + content</li>
+                        <li>Curriculum alignment + assessments</li>
+                        <li>Teacher training (1-2 sessions)</li>
+                        <li>Target: Next Education, Navneet</li>
+                    </ul>
+                </div>
+
+                <div class="price-tier-item tier-3">
+                    <div class="price-tier-title">Premium Tier (Tier-1 Private Schools, Tier-1 Cities)</div>
+                    <div class="price-tier-price">₹50,000-100,000+ / school / year</div>
+                    <ul class="feature-list">
+                        <li>Full-stack curriculum + software + hardware</li>
+                        <li>Dedicated onsite teacher training</li>
+                        <li>Implementation support + managed services</li>
+                        <li>Target: LEAD, Tata ClassEdge, Extramarks Smart Class</li>
+                    </ul>
+                </div>
+
+                <div class="price-tier-item">
+                    <div class="price-tier-title">Consumer/Direct Tier (Individual Students, Online)</div>
+                    <div class="price-tier-price">₹60,000-80,000 / year (online) | ₹2-5 Lakh / year (microschool)</div>
+                    <ul class="feature-list">
+                        <li>Subscription app + self-paced learning</li>
+                        <li>Premium pedagogy + personalization</li>
+                        <li>Target: Dreamtime (online/microschool), Extramarks app</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="key-insights" style="margin-top: 2rem;">
+                <h3>Pricing Strategy Insights</h3>
+                <div class="insight-item"><strong>Transparency Gap:</strong> Most institutional players hide pricing behind "custom quotes"; only Dreamtime and iDream publish clear per-student/per-year pricing.</div>
+                <div class="insight-item"><strong>Hardware Bundling Persist:</strong> LEAD, Tata ClassEdge, iDream bundle devices (tablets, Chromebooks, IFPs) especially for government schemes; hardware drives customer lock-in.</div>
+                <div class="insight-item"><strong>Freemium Trend:</strong> S Chand (Learnflix), Extramarks app, Navneet AI adopting consumer SaaS models (freemium + tiered subscriptions) for direct-to-student channels.</div>
+                <div class="insight-item"><strong>Affordability Crisis:</strong> Mass private-school segment (₹500-3,000/student/year budget) underserved by premium players; gap for 5-10x cheaper "accessible + effective" solutions.</div>
+            </div>
+        </section>
+
+        <!-- Reputation & Reviews Analysis -->
+        <section>
+            <h2 class="section-title">Reputation & Reviews Analysis</h2>
+
+            <div class="card" style="margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 1rem; color: var(--primary);">Customer Satisfaction Ratings</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Company</th>
+                            <th>Credibility Rating</th>
+                            <th>Primary Data Source</th>
+                            <th>Sample Size</th>
+                            <th>Key Finding</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Tata ClassEdge</strong></td>
+                            <td><span style="color: var(--accent-3); font-weight: 600;">4.5/5</span></td>
+                            <td>TechJockey</td>
+                            <td>7 reviews</td>
+                            <td>Highest rated; Tata brand backing credible</td>
+                        </tr>
+                        <tr>
+                            <td><strong>EuroKids</strong></td>
+                            <td><span style="color: var(--accent-3); font-weight: 600;">4.0/5</span></td>
+                            <td>AmbitionBox (employee)</td>
+                            <td>370-406 reviews</td>
+                            <td>Preschool-focused; limited K-12 data</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Extramarks (Google Play)</strong></td>
+                            <td><span style="color: var(--accent-1); font-weight: 600;">4.7/5</span></td>
+                            <td>Google Play Store</td>
+                            <td>127K reviews</td>
+                            <td>App quality high; customer service issues hide negative ratings</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Extramarks (Customer Service)</strong></td>
+                            <td><span style="color: var(--accent-2); font-weight: 600;">3.3/5</span></td>
+                            <td>SmartCustomer, ComplaintsBoard</td>
+                            <td>169 reviews</td>
+                            <td>36% one-star reviews; refund complaints prominent</td>
+                        </tr>
+                        <tr>
+                            <td><strong>LEAD School</strong></td>
+                            <td><span style="color: var(--accent-1); font-weight: 600;">3.3/5</span></td>
+                            <td>AmbitionBox (employee)</td>
+                            <td>750-800 reviews</td>
+                            <td>Employee satisfaction moderate; job security concern (2.6/5)</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Next Education</strong></td>
+                            <td><span style="color: var(--accent-1); font-weight: 600;">3.6/5</span></td>
+                            <td>AmbitionBox (employee)</td>
+                            <td>Limited</td>
+                            <td>Limited independent parent reviews</td>
+                        </tr>
+                        <tr>
+                            <td><strong>XSEED</strong></td>
+                            <td><span style="color: var(--accent-2); font-weight: 600;">2.9/5</span></td>
+                            <td>AmbitionBox (employee)</td>
+                            <td>130 reviews</td>
+                            <td>Below-average employee experience; limited parent data</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="grid">
+                <div class="card">
+                    <h3 style="margin-bottom: 1rem; color: var(--primary);">Positive Themes Across Market</h3>
+                    <ul style="margin-left: 1.5rem;">
+                        <li><strong>Rich Content:</strong> Extramarks, XSEED praised for comprehensive resources</li>
+                        <li><strong>Digital Engagement:</strong> LEAD, Next Education improve parent involvement</li>
+                        <li><strong>Teacher Training:</strong> XSEED certified 100K+ teachers</li>
+                        <li><strong>Scale & Reach:</strong> Large student numbers (10M+) signal adoption</li>
+                        <li><strong>Outcome Focus:</strong> LEAD improving concept clarity (parent testimonials)</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3 style="margin-bottom: 1rem; color: var(--primary);">Negative Themes (Pain Points)</h3>
+                    <ul style="margin-left: 1.5rem;">
+                        <li><strong>Refund Issues</strong> (MOST COMMON): 28.6% complaint resolution rate</li>
+                        <li><strong>Support Quality:</strong> Gaps between app ratings and customer service</li>
+                        <li><strong>Staff Burnout:</strong> LEAD, XSEED employee churn concerns</li>
+                        <li><strong>Class Scheduling:</strong> Confusion, cancellations without notice</li>
+                        <li><strong>Aggressive Sales:</strong> Parent complaints of sales pressure</li>
+                        <li><strong>Job Security:</strong> LEAD 2.6/5 rating suggests instability</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="recommendation-box">
+                <h4>Market Entry Opportunity: Competitive Gaps in Reputation</h4>
+                <ul>
+                    <li><strong>Transparent, Responsive Customer Support:</strong> Build reputation through visible, rapid response to issues (counter largest complaint theme)</li>
+                    <li><strong>Independent Third-Party Validation:</strong> Commission outcome studies; publish case studies with measurable results (most competitors lack this)</li>
+                    <li><strong>Robust Online Community for Administrators:</strong> Build LinkedIn school networks, administrator forums (no major competitor has visible community)</li>
+                    <li><strong>Transparent Pricing & Refund Policy:</strong> Clear cancellation/refund policies, proactive notifications (address top complaint)</li>
+                    <li><strong>Niche Segment Focus:</strong> Specialize in one market segment (e.g., "Best for Tier-2 schools") vs. trying to serve all segments</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Market Entry Strategy -->
+        <section>
+            <h2 class="section-title">Market Entry Strategy: Gaps & Opportunities</h2>
+
+            <div class="card" style="margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 1rem; color: var(--primary);">Underserved Market Segments</h3>
+                <div class="gap-analysis">
+                    <div class="gap-item">
+                        <strong>Tier-2 & Tier-3 Cities (Primary Gap):</strong> Market valued at ~$1.8B with 65-70% of new middle-income growth, yet most competitors concentrate in metros. Limited distribution networks; high direct sales CAC.
+                    </div>
+                    <div class="gap-item">
+                        <strong>Low-Fee Private Schools (Mass Market):</strong> 3.5+ lakh private schools with ₹500-3,000/student/year budgets vs. ₹10,000+ in premium schools. Most incumbent solutions too feature-rich for affordability tier.
+                    </div>
+                    <div class="gap-item">
+                        <strong>Grades 1-5 & Foundational Learning:</strong> Supplementary tutoring still offline; only 61 of 399 preschool startups funded. Opportunity for digitized foundational literacy/numeracy.
+                    </div>
+                    <div class="gap-item">
+                        <strong>State-Board Curriculum:</strong> Most edtech (CBSE/ICSE-focused); state-board students in Tier-2/3 cities underserved with limited content in regional languages.
+                    </div>
+                    <div class="gap-item">
+                        <strong>Outcome Accountability:</strong> Schools want proof of learning impact, not engagement metrics. No major platform has integrated measurement framework showing ROI.
+                    </div>
+                </div>
+            </div>
+
+            <div class="key-insights">
+                <h3>Recommended Market Entry Positioning</h3>
+                <div class="insight-item"><strong>Core Differentiation:</strong> "Bharat-First Edtech" - Outcome-focused, teacher-centric, offline-first platform built specifically for Tier-2/3 private schools with limited budgets and intermittent connectivity.</div>
+                <div class="insight-item"><strong>Outcome-First Design:</strong> Integrated learning outcome measurement (pre/post assessments, conceptual mastery, test score correlation). Monthly learning outcome reports for principals, not just engagement metrics.</div>
+                <div class="insight-item"><strong>Teacher-Centric Model:</strong> Scripted lesson plans, offline teaching guides, monthly WhatsApp office hours. 10-minute lightweight teacher onboarding (not 2-day training).</div>
+                <div class="insight-item"><strong>Offline-First Architecture:</strong> Content downloads to devices; works without internet; auto-sync when connectivity returns. Progressive web app with service worker caching.</div>
+                <div class="insight-item"><strong>Transparent Pricing:</strong> Per-student outcome pricing (e.g., ₹150/student/month base + ₹20/point improvement). Base tier: ₹200-300/student/year. Premium tier: ₹500-1,000/student/year.</div>
+            </div>
+
+            <div class="card" style="margin-bottom: 2rem;">
+                <h3 style="margin-bottom: 1rem; color: var(--primary);">Go-to-Market Strategy: 12-Month Roadmap</h3>
+                <div style="background: var(--light-bg); padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem;">
+                    <h4 style="color: var(--primary); margin-bottom: 1rem;">Phase 1: MVP Build & Pilot (Months 1-3) - Indore Single-City Focus</h4>
+                    <ul style="margin-left: 1.5rem;">
+                        <li><strong>Product:</strong> MVP teacher dashboard + student practice engine + assessment module; offline-first PWA</li>
+                        <li><strong>Content:</strong> Math + Science, Grades 6-10, CBSE curriculum</li>
+                        <li><strong>Go-to-Market:</strong> 10-15 pilot schools, 5-6 paid conversions, ₹7.5-10L ARR by month 3</li>
+                        <li><strong>Success Metrics:</strong> 50%+ pilot-to-paid conversion, NPS > 40, teacher adoption > 70%</li>
+                    </ul>
+                </div>
+
+                <div style="background: var(--light-bg); padding: 1.5rem; border-radius: 8px; margin-bottom: 1rem;">
+                    <h4 style="color: var(--primary); margin-bottom: 1rem;">Phase 2: Scale & Optimize (Months 4-6) - Tier-2 Cluster Expansion</h4>
+                    <ul style="margin-left: 1.5rem;">
+                        <li><strong>Product:</strong> Hindi-medium content, state-board adaptations (MP, UP, Gujarat), parent app</li>
+                        <li><strong>Channels:</strong> Federation partnerships (FIAPO state chapters), 1-2 reference customers for co-marketing</li>
+                        <li><strong>Target:</strong> 30-40 paid schools across 4-5 tier-2 cities, ₹50-60L ARR by month 6</li>
+                        <li><strong>Success Metrics:</strong> 15-20% month-on-month growth (school addition), churn <20%</li>
+                    </ul>
+                </div>
+
+                <div style="background: var(--light-bg); padding: 1.5rem; border-radius: 8px;">
+                    <h4 style="color: var(--primary); margin-bottom: 1rem;">Phase 3: Cluster Expansion (Months 7-12) - Tier-3 & Regional Clusters</h4>
+                    <ul style="margin-left: 1.5rem;">
+                        <li><strong>Product:</strong> Advanced analytics, outcome-based pricing module, 2-3 regional language support</li>
+                        <li><strong>Expansion:</strong> Tier-3 cities via consultancy affiliates, South/East regional clusters</li>
+                        <li><strong>Target:</strong> 90-120 paying schools, ₹1.8-2.5Cr ARR, 500K+ students on platform by month 12</li>
+                        <li><strong>Success Metrics:</strong> 200+ schools by month 12 (IPO-ready scale), NPS > 50, churn <15%</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card">
+                <h3 style="margin-bottom: 1rem; color: var(--primary);">Target Pricing Model (Tier-2 Private Schools)</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Tier</th>
+                            <th>Target Market</th>
+                            <th>Price</th>
+                            <th>Features</th>
+                            <th>Expected Adoption</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Starter</strong></td>
+                            <td>Low-fee private (300-500 students)</td>
+                            <td>₹150/student/year</td>
+                            <td>Core content (Math+Science, Gr6-10), basic assessments, 1 training</td>
+                            <td>60% of cohort</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Professional</strong></td>
+                            <td>Mid-tier private (500-1,500 students)</td>
+                            <td>₹350/student/year + ₹20K implementation</td>
+                            <td>Full curriculum, advanced assessments, 4 training sessions, outcome dashboard</td>
+                            <td>30% of cohort</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Enterprise</strong></td>
+                            <td>Premium private (1,500-2,000+ students)</td>
+                            <td>₹600/student/year + ₹50K impl + 15% outcome-share</td>
+                            <td>Everything + custom adaptations, 10 training, advanced analytics</td>
+                            <td>10% of cohort</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="recommendation-box">
+                <h4>Critical Success Factors for Market Entry</h4>
+                <ul>
+                    <li><strong>Learning Outcome Proof:</strong> First 20 schools must show measurable test score gains within 6 months</li>
+                    <li><strong>Teacher Adoption:</strong> If teacher usage drops below 60% by month 3, pivot product and training model</li>
+                    <li><strong>Federation Partnership:</strong> Secure at least 1 major state-level federation partnership by month 4</li>
+                    <li><strong>Offline Reliability:</strong> Platform must work reliably without internet in Tier-2/3 environments</li>
+                    <li><strong>Cost Discipline:</strong> Maintain CAC < ₹35K per school through federation/affiliate channels</li>
+                    <li><strong>Regional Adaptation:</strong> Hindi-medium and state-board content ready by month 6</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Competitive Positioning -->
+        <section>
+            <h2 class="section-title">Head-to-Head Competitive Positioning</h2>
+
+            <div class="card">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Factor</th>
+                            <th>LEAD School</th>
+                            <th>Extramarks</th>
+                            <th>Your Opportunity</th>
+                            <th>Competitive Edge</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Price (Tier-2 schools)</strong></td>
+                            <td>₹1,000-2,000/student/year</td>
+                            <td>₹1,500-3,000/student/year</td>
+                            <td>₹150-600/student/year</td>
+                            <td>5-10x cheaper; mass-market affordable</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Offline Capability</strong></td>
+                            <td>Partial</td>
+                            <td>None</td>
+                            <td>Native offline-first PWA</td>
+                            <td>Essential for Tier-2/3; internet unreliable</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Teacher Training</strong></td>
+                            <td>Heavy (3-5 days onsite)</td>
+                            <td>Light (email/video)</td>
+                            <td>Lightweight (10 min) + ongoing community</td>
+                            <td>Lower implementation friction for SMB schools</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Outcome Focus</strong></td>
+                            <td>Moderate (engagement > learning)</td>
+                            <td>Moderate (engagement > learning)</td>
+                            <td>Strong (learning outcome dashboard)</td>
+                            <td>Clearer ROI visibility for principals</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Regional Languages</strong></td>
+                            <td>Limited</td>
+                            <td>Partial</td>
+                            <td>Full (Hindi, regional)</td>
+                            <td>Vernacular-first for state-board students</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Tier-2/3 Penetration</strong></td>
+                            <td>Low (metro-focused)</td>
+                            <td>Low (metro-focused)</td>
+                            <td>High (by design)</td>
+                            <td>Native to target segment; not afterthought</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Distribution Channels</strong></td>
+                            <td>Direct sales (high CAC)</td>
+                            <td>Direct sales + app</td>
+                            <td>Federation + affiliate partnerships</td>
+                            <td>Scalable channels for SMB segment</td>
+                        </tr>
+                        <tr>
+                            <td><strong>State-Board Support</strong></td>
+                            <td>Minimal (CBSE-focused)</td>
+                            <td>Minimal (CBSE-focused)</td>
+                            <td>Planned (MP, UP, Gujarat, others)</td>
+                            <td>Underserved student majority in Tier-2/3</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Key Takeaways & Recommendations -->
+        <section>
+            <h2 class="section-title">Key Takeaways & Recommendations</h2>
+
+            <div class="key-insights">
+                <h3>Top 5 Strategic Recommendations</h3>
+                <div class="insight-item"><strong>1. Focus on Tier-2/3 Private Schools:</strong> 65-70% of new middle-income growth comes from Tier-2/3; current players concentrate in metros. This segment is underserved with affordable solutions.</div>
+                <div class="insight-item"><strong>2. Prioritize Learning Outcomes Over Features:</strong> Schools demand measurable test score improvements; build integrated measurement framework showing ROI. This differentiates from incumbents (engagement-focused).</div>
+                <div class="insight-item"><strong>3. Invest in Offline-First Technology:</strong> Tier-2/3 cities have intermittent broadband; offline capability is not a "nice-to-have" but essential. This is a major gap for all incumbents.</div>
+                <div class="insight-item"><strong>4. Use Federation & Affiliate Channels:</strong> Direct sales CAC is prohibitive for SMB segment. Partner with school associations, NGOs, teacher networks to lower CAC and reach scale faster.</div>
+                <div class="insight-item"><strong>5. Build Transparent Customer Support Reputation:</strong> Refund issues and poor support are top complaints across market. Build competitive moat through responsive support and community (creates stickiness).</div>
+            </div>
+
+            <div class="grid">
+                <div class="recommendation-box">
+                    <h4>Market Expansion Timeline</h4>
+                    <ul>
+                        <li><strong>Months 1-3:</strong> Indore pilot; product-market fit proof</li>
+                        <li><strong>Months 4-6:</strong> Tier-2 cluster (5-7 cities); federation partnerships</li>
+                        <li><strong>Months 7-12:</strong> Tier-3 expansion + 2nd regional cluster (South/East)</li>
+                        <li><strong>Month 12 Target:</strong> 200+ schools, ₹1.8-2.5Cr ARR, 500K+ students (IPO-ready scale)</li>
+                    </ul>
+                </div>
+
+                <div class="recommendation-box">
+                    <h4>Defensible Competitive Moats</h4>
+                    <ul>
+                        <li><strong>Outcome Data:</strong> Learning outcome dataset tied to schools; becomes proprietary asset</li>
+                        <li><strong>Community Lock-in:</strong> Teacher networks, school administrator forums create switching costs</li>
+                        <li><strong>Offline Capability:</strong> Technical moat; hard to replicate for incumbents</li>
+                        <li><strong>Regional Content:</strong> State-board, vernacular language customization; local expertise moat</li>
+                        <li><strong>Trust Reputation:</strong> Build reputation for support quality + outcome transparency (credibility moat)</li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="card" style="background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%); border: 2px solid var(--accent-1);">
+                <h3 style="color: var(--primary); margin-bottom: 1rem;">Market Entry Risk Mitigation</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Key Risk</th>
+                            <th>Likelihood</th>
+                            <th>Impact</th>
+                            <th>Mitigation Strategy</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Slower-than-expected adoption in Tier-2/3</td>
+                            <td><span style="color: var(--danger);">High</span></td>
+                            <td><span style="color: var(--danger);">High</span></td>
+                            <td>Pre-research willingness to pay; run 10-15 pilot cohorts; conservative growth targets; federation partnerships early</td>
+                        </tr>
+                        <tr>
+                            <td>Teacher adoption resistance</td>
+                            <td><span style="color: var(--danger);">High</span></td>
+                            <td><span style="color: var(--danger);">High</span></td>
+                            <td>Invest heavily in teacher onboarding; lightweight training; hire education background sales reps; ongoing support</td>
+                        </tr>
+                        <tr>
+                            <td>Competitive response (price wars)</td>
+                            <td><span style="color: var(--warning);">Medium</span></td>
+                            <td><span style="color: var(--warning);">Medium</span></td>
+                            <td>Differentiate on outcomes; build switching costs via data; maintain cost advantage via channels</td>
+                        </tr>
+                        <tr>
+                            <td>State-board curriculum complexity</td>
+                            <td><span style="color: var(--warning);">Medium</span></td>
+                            <td><span style="color: var(--danger);">High</span></td>
+                            <td>Start with CBSE/ICSE; hire regional curriculum experts; partner with state boards</td>
+                        </tr>
+                        <tr>
+                            <td>Offline architecture technical debt</td>
+                            <td><span style="color: var(--warning);">Medium</span></td>
+                            <td><span style="color: var(--warning);">Medium</span></td>
+                            <td>Invest in PWA architecture early; test extensively in low-bandwidth scenarios; dedicated infrastructure team</td>
+                        </tr>
+                        <tr>
+                            <td>Regulatory change (data privacy, GST)</td>
+                            <td><span style="color: var(--warning);">Medium</span></td>
+                            <td><span style="color: var(--warning);">Medium</span></td>
+                            <td>DPDP Act compliance by May 2027; monitor edtech GST policy; engage with regulatory bodies early</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Sector Trends & Outlook -->
+        <section>
+            <h2 class="section-title">Market Trends & Outlook (2026-2030)</h2>
+
+            <div class="grid">
+                <div class="card">
+                    <h3 style="margin-bottom: 1rem; color: var(--primary);">Consolidation & Profitability</h3>
+                    <ul style="margin-left: 1.5rem;">
+                        <li>Market shifting from "funding-led growth" to "model-led consolidation"</li>
+                        <li>97% decline in new startups (1,877 in 2021 → 55 in 2025)</li>
+                        <li>Only profitable or near-profitability companies attracting investor interest</li>
+                        <li>BYJU'S insolvency shaping 2024-2025 sentiment; caution on valuations</li>
+                        <li>IPO wave (Physics Wallah $3.6B in Nov 2025) validates market maturation</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3 style="margin-bottom: 1rem; color: var(--primary);">Technology Adoption Trends</h3>
+                    <ul style="margin-left: 1.5rem;">
+                        <li><strong>AI as Differentiator:</strong> Personalized learning, outcome tracking, automated assessment</li>
+                        <li><strong>Hybrid Learning:</strong> Post-COVID blended models stabilizing</li>
+                        <li><strong>School-First Approach:</strong> Shift from D2C to institutional (B2B2C) models</li>
+                        <li><strong>Content Localization:</strong> Vernacular + local language content gaining traction</li>
+                        <li><strong>Offline-First:</strong> Critical for Tier 2/3 penetration</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3 style="margin-bottom: 1rem; color: var(--primary);">Business Model Evolution</h3>
+                    <ul style="margin-left: 1.5rem;">
+                        <li><strong>B2B2C School Partnerships:</strong> LEAD, Next Education, iDream focusing on institutional adoption (most durable revenue)</li>
+                        <li><strong>Supplementary Education:</strong> Extramarks, test-prep platforms dominating stable segment</li>
+                        <li><strong>Outcome-Based Pricing:</strong> Emerging model (e.g., % of test score gains)</li>
+                        <li><strong>Global Expansion:</strong> Indian edtech going global for growth</li>
+                        <li><strong>Freemium + Tiered SaaS:</strong> Consumer app models replacing one-time purchase</li>
+                    </ul>
+                </div>
+
+                <div class="card">
+                    <h3 style="margin-bottom: 1rem; color: var(--primary);">2030 Market Outlook</h3>
+                    <ul style="margin-left: 1.5rem;">
+                        <li><strong>Market Size:</strong> Projected ₹25-30 billion (up from $7.5B in 2024)</li>
+                        <li><strong>Key Drivers:</strong> Tier-2/3 expansion, parental spending, NEP 2020 alignment</li>
+                        <li><strong>Sector Sentiment:</strong> "Rise after the fall" - sector correcting but opportunities in viable segments</li>
+                        <li><strong>Investor Focus:</strong> Outcome-conscious learners, credibility scrutiny, sustainable unit economics</li>
+                        <li><strong>Consolidation Expected:</strong> From 11+ players to 5-7 dominant platforms + niches</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <div class="footer">
+            <p><strong>Report Generated:</strong> December 22, 2026</p>
+            <p><strong>Research Coverage:</strong> K-12 edtech landscape (2024-2026) | 11+ competitive players | Tier-1 to Tier-3 markets | B2B2C, B2B, and direct-to-consumer models</p>
+            <p><strong>Methodology:</strong> Synthesis of 4 comprehensive research studies - Market Landscape, Services & Pricing, Reputation & Reviews, Market Entry Strategy</p>
+            <p><strong>Data Quality:</strong> Medium-to-high confidence on market size, funding rounds, and competitive positioning. Lower confidence on exact pricing (varies by negotiation). Most data from 2024-2026 sources.</p>
+            <p style="margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border);">This report is intended for investor, stakeholder, and strategic planning review. All data sourced from public market research, company websites, venture databases, and trade publications.</p>
+        </div>
+    </div>
+</body>
+</html>
